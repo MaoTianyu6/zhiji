@@ -1,0 +1,5614 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-07-03",
+  "description": "植集 MVP 植物图鉴数据 - 包含物种和品种",
+  "species_count": 108,
+  "cultivar_count": 454,
+  "categories": [
+    { "id": "foliage", "name": "观叶植物", "icon": "🌿" },
+    { "id": "flowering", "name": "开花植物", "icon": "🌸" },
+    { "id": "succulent", "name": "多肉植物", "icon": "🌵" },
+    { "id": "tree", "name": "乔木/灌木", "icon": "🌳" },
+    { "id": "fern", "name": "蕨类", "icon": "🍀" },
+    { "id": "palm", "name": "棕榈", "icon": "🌴" },
+    { "id": "herb", "name": "香草", "icon": "🌱" }
+  ],
+  "species": [
+    {
+      "id": "sp-001",
+      "scientific_name": "Epipremnum aureum",
+      "common_names": ["绿萝", "魔鬼藤", "黄金葛"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "绿萝是室内最常见的观叶植物之一，生命力顽强，易于养护。",
+      "description": "绿萝原产于所罗门群岛，是一种攀援植物。其心形叶片带有金色斑纹，在光照充足时会更加鲜艳。绿萝被认为是吸收甲醛和苯的能手，是天然的空气净化器。",
+      "origin": "所罗门群岛",
+      "light_requirement": "low_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "藤长可达数米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-001-1",
+          "cultivar_name": "黄金葛",
+          "common_names": ["黄金绿萝", "金叶绿萝"],
+          "distinctive_features": ["叶片全金色", "无绿色斑纹", "光照需求略高"],
+          "parent_id": "sp-001"
+        },
+        {
+          "id": "cv-001-2",
+          "cultivar_name": "雪花葛",
+          "common_names": ["雪花绿萝", "白斑绿萝"],
+          "distinctive_features": ["叶片带有白色斑纹", "锦化程度中等", "生长较慢"],
+          "parent_id": "sp-001"
+        },
+        {
+          "id": "cv-001-3",
+          "cultivar_name": "大理石皇后",
+          "common_names": ["大理石绿萝"],
+          "distinctive_features": ["叶片有大理石纹", "白色和绿色相间", "观赏价值高"],
+          "parent_id": "sp-001"
+        }
+      ]
+    },
+    {
+      "id": "sp-002",
+      "scientific_name": "Monstera deliciosa",
+      "common_names": ["龟背竹", "蓬莱蕉", "电信兰"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "龟背竹以其独特的裂叶著称，是网红室内观叶植物。",
+      "description": "龟背竹原产于墨西哥和中美洲热带地区。其叶片呈心形，成熟后会出现自然的裂叶和孔洞，这是其学名'monstera'（意为怪物的）的由来。龟背竹生长较快，可长成大型室内植物。",
+      "origin": "墨西哥、中美洲",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高可达3米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-002-1",
+          "cultivar_name": "白斑龟背竹",
+          "common_names": ["白龟", "锦化龟背竹"],
+          "distinctive_features": ["叶片带有白色斑纹", "锦化程度不一", "较为稀有"],
+          "parent_id": "sp-002"
+        },
+        {
+          "id": "cv-002-2",
+          "cultivar_name": "黄斑龟背竹",
+          "common_names": ["黄龟"],
+          "distinctive_features": ["叶片带有黄色斑纹", "锦化个体", "需要更多光照"],
+          "parent_id": "sp-002"
+        },
+        {
+          "id": "cv-002-3",
+          "cultivar_name": "迷你龟背竹",
+          "common_names": ["姬龟背"],
+          "distinctive_features": ["叶片较小", "裂叶较少", "适合小空间"],
+          "parent_id": "sp-002"
+        }
+      ]
+    },
+    {
+      "id": "sp-003",
+      "scientific_name": "Ficus lyrata",
+      "common_names": ["琴叶榕", "榕树", "大叶榕"],
+      "family": "桑科",
+      "category": "tree",
+      "summary": "琴叶榕叶片宽大如提琴，是极受喜爱的室内观叶乔木。",
+      "description": "琴叶榕原产于西非热带地区，因其叶片形状像小提琴而得名。叶片巨大，可达45厘米长，表面有革质光泽。琴叶榕在室内可长成中大型乔木，是客厅和办公室的常见绿植。",
+      "origin": "西非热带地区",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 16,
+      "temperature_max": 28,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高可达2-3米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-003-1",
+          "cultivar_name": "斑叶琴叶榕",
+          "common_names": ["锦化琴叶榕"],
+          "distinctive_features": ["叶片带有白色或黄色斑纹", "较为稀有", "生长较慢"],
+          "parent_id": "sp-003"
+        }
+      ]
+    },
+    {
+      "id": "sp-004",
+      "scientific_name": "Jasminum sambac",
+      "common_names": ["茉莉花", "茉莉", "阿拉伯茉莉"],
+      "family": "木犀科",
+      "category": "flowering",
+      "summary": "茉莉花芳香馥郁，是著名的观赏花卉和香料植物。",
+      "description": "茉莉花原产于印度、巴基斯坦等地，是一种常绿攀援灌木。花朵白色，芳香浓郁，常用于制作茉莉花茶和提取香料。茉莉花是福州的市花，在中国有悠久的栽培历史。",
+      "origin": "印度、巴基斯坦",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高可达1-3米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-004-1",
+          "cultivar_name": "普通重瓣茉莉",
+          "common_names": ["重瓣茉莉"],
+          "distinctive_features": ["花瓣层层叠叠", "花型饱满", "香气浓郁"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-2",
+          "cultivar_name": "笔尖茉莉",
+          "common_names": ["尖瓣茉莉", "毛茉莉"],
+          "distinctive_features": ["花瓣细长如笔尖", "花型独特", "香气清新"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-3",
+          "cultivar_name": "毛重瓣茉莉",
+          "common_names": ["毛茉莉"],
+          "distinctive_features": ["花蕾有绒毛", "花瓣较多", "抗寒性较强"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-4",
+          "cultivar_name": "虎须茉莉",
+          "common_names": ["窄叶茉莉"],
+          "distinctive_features": ["叶片较窄", "花型似虎须", "较为少见"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-5",
+          "cultivar_name": "菊花茉莉",
+          "common_names": ["菊茉莉"],
+          "distinctive_features": ["花瓣细长如菊花", "花型大", "香气持久"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-6",
+          "cultivar_name": "双瓣茉莉",
+          "common_names": ["复瓣茉莉"],
+          "distinctive_features": ["花瓣两层", "花型较小", "花量极大", "最常见品种"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-7",
+          "cultivar_name": "宝珠茉莉",
+          "common_names": ["宝珠"],
+          "distinctive_features": ["花型如宝珠", "花瓣圆润", "浓香型", "珍贵品种"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-8",
+          "cultivar_name": "金茉莉",
+          "common_names": ["黄金茉莉"],
+          "distinctive_features": ["花色淡黄", "带有金色光泽", "香气袭人", "较为稀有"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-9",
+          "cultivar_name": "铁茉莉",
+          "common_names": ["刺茉莉"],
+          "distinctive_features": ["枝条有刺", "花小而香", "叶片革质", "抗性强"],
+          "parent_id": "sp-004"
+        },
+        {
+          "id": "cv-004-10",
+          "cultivar_name": "华兴茉莉",
+          "common_names": ["华兴"],
+          "distinctive_features": ["花瓣较多(17-21瓣)", "花型特大", "福州传统品种", "名贵"],
+          "parent_id": "sp-004"
+        }
+      ]
+    },
+    {
+      "id": "sp-005",
+      "scientific_name": "Phalaenopsis aphrodite",
+      "common_names": ["蝴蝶兰", "蝶兰", "台湾蝴蝶兰"],
+      "family": "兰科",
+      "category": "flowering",
+      "summary": "蝴蝶兰花形优美如蝴蝶展翅，是年宵花之王。",
+      "description": "蝴蝶兰原产于亚洲热带地区，包括中国台湾、云南等地。其花形优雅，色彩丰富，有'兰花之后'的美誉。蝴蝶兰是世界上最畅销的兰花品种，也是重要的年宵花卉。",
+      "origin": "亚洲热带",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "low",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 30,
+      "difficulty": 3,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "slow",
+      "blooming_season": "冬春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-005-1",
+          "cultivar_name": "大白花蝴蝶兰",
+          "common_names": ["白蝴蝶兰"],
+          "distinctive_features": ["花色纯白", "花型大", "经典品种"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-2",
+          "cultivar_name": "粉花蝴蝶兰",
+          "common_names": ["粉蝴蝶兰"],
+          "distinctive_features": ["花色粉红", "花瓣带有斑点", "渐变色彩"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-3",
+          "cultivar_name": "黄花蝴蝶兰",
+          "common_names": ["黄蝴蝶兰"],
+          "distinctive_features": ["花色金黄", "部分带有红唇", "较为名贵"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-4",
+          "cultivar_name": "红花蝴蝶兰",
+          "common_names": ["红蝴蝶兰"],
+          "distinctive_features": ["花色红色至紫红", "年宵花主力", "品种繁多"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-5",
+          "cultivar_name": "斑点蝴蝶兰",
+          "common_names": ["撒金蝴蝶兰"],
+          "distinctive_features": ["花瓣带有斑点", "花型独特", "变异品种"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-6",
+          "cultivar_name": "V3蝴蝶兰",
+          "common_names": ["白花V3", "经典白花"],
+          "distinctive_features": ["花色洁白", "花序长", "花朵排列整齐", "国际主流品种"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-7",
+          "cultivar_name": "红太阳",
+          "common_names": ["红太阳蝴蝶兰"],
+          "distinctive_features": ["深红色花", "花心金黄", "如太阳般灿烂", "台湾选育"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-8",
+          "cultivar_name": "满天红",
+          "common_names": ["粉红满天红"],
+          "distinctive_features": ["花色粉红密集", "花序紧凑", "如满天星辰", "年宵花"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-9",
+          "cultivar_name": "金蝶",
+          "common_names": ["黄花金蝶"],
+          "distinctive_features": ["金黄色花瓣", "带有红色斑点", "形如蝴蝶", "名贵品种"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-10",
+          "cultivar_name": "小梅花",
+          "common_names": ["小梅花蝴蝶兰"],
+          "distinctive_features": ["花型如梅花", "小巧玲珑", "粉白色系", "清新雅致"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-11",
+          "cultivar_name": "卡通",
+          "common_names": ["卡通蝴蝶兰"],
+          "distinctive_features": ["带有条纹", "色彩对比强", "趣味性高", "受年轻喜爱"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-12",
+          "cultivar_name": "香美人",
+          "common_names": ["香美人蝴蝶兰"],
+          "distinctive_features": ["花朵有香气", "粉红色系", "花期长", "兼具观赏与香氛"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-13",
+          "cultivar_name": "聚宝",
+          "common_names": ["聚宝蝴蝶兰"],
+          "distinctive_features": ["金黄色带红晕", "花序排列整齐", "花期长", "年宵花热门"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-14",
+          "cultivar_name": "红龙",
+          "common_names": ["红龙蝴蝶兰"],
+          "distinctive_features": ["深红色花", "花序如龙形", "气势磅礴", "红色系经典"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-15",
+          "cultivar_name": "天宫一号",
+          "common_names": ["天宫"],
+          "distinctive_features": ["白色带红唇", "花型特大", "台湾航天命名", "高雅名贵"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-16",
+          "cultivar_name": "台北小姐",
+          "common_names": ["台北小姐兰"],
+          "distinctive_features": ["粉白相间", "带有红色唇瓣", "姿态优雅", "经典台产"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-17",
+          "cultivar_name": "光华之光",
+          "common_names": ["光华"],
+          "distinctive_features": ["纯白花色", "花瓣光泽好", "花型端正", "切花专用"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-18",
+          "cultivar_name": "熊猫",
+          "common_names": ["熊猫蝴蝶兰"],
+          "distinctive_features": ["白底红纹路", "如熊猫般可爱", "趣味性强", "收藏家爱"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-19",
+          "cultivar_name": "小确幸",
+          "common_names": ["小确幸兰"],
+          "distinctive_features": ["迷你型", "粉红色", "可爱小巧", "适合桌面"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-20",
+          "cultivar_name": "大财神",
+          "common_names": ["财神兰"],
+          "distinctive_features": ["金黄带红点", "寓意财源广进", "年宵花", "吉祥喜庆"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-21",
+          "cultivar_name": "金桔",
+          "common_names": ["金桔兰"],
+          "distinctive_features": ["橙黄色花", "如金桔果实", "新年吉祥", "广东过年必备"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-22",
+          "cultivar_name": "黑珍珠",
+          "common_names": ["黑珍珠兰"],
+          "distinctive_features": ["深红近黑", "如黑珍珠般珍贵", "稀有品种", "高价值"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-23",
+          "cultivar_name": "碧玉",
+          "common_names": ["碧玉兰"],
+          "distinctive_features": ["粉绿色花", "如碧玉般温润", "清新脱俗", "少见品种"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-24",
+          "cultivar_name": "路易斯",
+          "common_names": ["路易斯蝴蝶兰"],
+          "distinctive_features": ["白花红心", "经典美国品种", "国际知名", "系出名门"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-25",
+          "cultivar_name": "红唇",
+          "common_names": ["红唇兰"],
+          "distinctive_features": ["花瓣边缘红色如唇", "对比强烈", "辨识度高", "时尚品种"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-26",
+          "cultivar_name": "珍珠",
+          "common_names": ["珍珠兰"],
+          "distinctive_features": ["白色圆润如珍珠", "光泽感强", "纯洁高雅", "婚礼常用"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-27",
+          "cultivar_name": "幻想",
+          "common_names": ["幻想曲"],
+          "distinctive_features": ["色彩变化丰富", "如幻想曲般多元", "每年花色不同", "趣味性高"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-28",
+          "cultivar_name": "彩云",
+          "common_names": ["彩云兰"],
+          "distinctive_features": ["粉紫白渐变如彩云", "如梦似幻", "晚霞意境", "优雅大气"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-29",
+          "cultivar_name": "满天星",
+          "common_names": ["星形兰"],
+          "distinctive_features": ["小花型", "花序如星空", "密密麻麻", "浪漫密集"],
+          "parent_id": "sp-005"
+        },
+        {
+          "id": "cv-005-30",
+          "cultivar_name": "白天使",
+          "common_names": ["白衣天使"],
+          "distinctive_features": ["雪白花瓣", "花心淡绿", "如天使纯洁", "气质高雅"],
+          "parent_id": "sp-005"
+        }
+      ]
+    },
+    {
+      "id": "sp-006",
+      "scientific_name": "Echeveria elegans",
+      "common_names": ["月影", "月光", "月影系"],
+      "family": "景天科",
+      "category": "succulent",
+      "summary": "月影是入门级多肉植物，叶片如莲花般排列。",
+      "description": "月影原产于墨西哥，是拟石莲属的代表品种。叶片呈蓝绿色，排列成完美的莲座状，边缘透明，在充足的光照下会呈现淡淡的粉色。月影是新手最推荐的多肉植物之一。",
+      "origin": "墨西哥",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "直径10-15厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-006-1",
+          "cultivar_name": "白月影",
+          "common_names": ["阿尔巴月影"],
+          "distinctive_features": ["叶片较白", "通透感强", "状态优美"],
+          "parent_id": "sp-006"
+        },
+        {
+          "id": "cv-006-2",
+          "cultivar_name": "粉月影",
+          "common_names": ["红边月影"],
+          "distinctive_features": ["叶片边缘粉红", "温差大时更艳", "经典品种"],
+          "parent_id": "sp-006"
+        },
+        {
+          "id": "cv-006-3",
+          "cultivar_name": "厚叶月影",
+          "common_names": ["月影sp"],
+          "distinctive_features": ["叶片较厚", "形态更圆润", "个体差异大"],
+          "parent_id": "sp-006"
+        }
+      ]
+    },
+    {
+      "id": "sp-007",
+      "scientific_name": "Haworthia cooperi",
+      "common_names": ["玉露", "水晶掌"],
+      "family": "百合科",
+      "category": "succulent",
+      "summary": "玉露叶片晶莹剔透如水晶，是十二卷属的明星品种。",
+      "description": "玉露原产于南非，是十二卷属中最具观赏价值的种类。叶片呈莲座状排列，顶端透明如水晶窗，在光线下呈现出独特的通透感。玉露适合在散射光下养护，强光会使其叶片变褐。",
+      "origin": "南非",
+      "light_requirement": "low_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "直径5-10厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-007-1",
+          "cultivar_name": "紫系玉露",
+          "common_names": ["紫肌玉露"],
+          "distinctive_features": ["叶片呈紫色", "窗面通透", "状态绮丽"],
+          "parent_id": "sp-007"
+        },
+        {
+          "id": "cv-007-2",
+          "cultivar_name": "绿系玉露",
+          "common_names": ["绿肌玉露"],
+          "distinctive_features": ["叶片翠绿", "窗面清晰", "经典品系"],
+          "parent_id": "sp-007"
+        },
+        {
+          "id": "cv-007-3",
+          "cultivar_name": "大型玉露",
+          "common_names": ["大窗玉露"],
+          "distinctive_features": ["株型较大", "窗面宽大", "生长较快"],
+          "parent_id": "sp-007"
+        },
+        {
+          "id": "cv-007-4",
+          "cultivar_name": "毛玉露",
+          "common_names": ["毛叶玉露"],
+          "distinctive_features": ["叶片有毛刺", "形态独特", "较为稀有"],
+          "parent_id": "sp-007"
+        }
+      ]
+    },
+    {
+      "id": "sp-008",
+      "scientific_name": "Acer palmatum",
+      "common_names": ["枫树", "鸡爪枫", "日本枫"],
+      "family": "槭树科",
+      "category": "tree",
+      "summary": "枫树秋叶红艳，是著名的观叶乔木。",
+      "description": "枫树广泛分布于北半球温带地区，以其掌状分裂的叶片和秋季绚丽的色彩著称。日本枫是枫树中最受欢迎的园艺品种，树形优美，色彩丰富，是盆景和庭院树种的重要代表。",
+      "origin": "日本、中国、朝鲜",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -10,
+      "temperature_max": 30,
+      "difficulty": 3,
+      "toxicity": "无毒",
+      "mature_size": "株高3-8米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-008-1",
+          "cultivar_name": "红枫",
+          "common_names": ["日本红枫", "鸡爪枫"],
+          "distinctive_features": ["叶片常年红色", "春秋最艳", "经典品种"],
+          "parent_id": "sp-008"
+        },
+        {
+          "id": "cv-008-2",
+          "cultivar_name": "青枫",
+          "common_names": ["绿枫", "日本绿枫"],
+          "distinctive_features": ["叶片绿色", "秋季变黄或红", "树形优美"],
+          "parent_id": "sp-008"
+        },
+        {
+          "id": "cv-008-3",
+          "cultivar_name": "橙之梦",
+          "common_names": ["橙梦枫"],
+          "distinctive_features": ["叶片金橙色", "色彩独特", "新叶更艳"],
+          "parent_id": "sp-008"
+        },
+        {
+          "id": "cv-008-4",
+          "cultivar_name": "羽毛枫",
+          "common_names": ["细叶枫"],
+          "distinctive_features": ["叶片深裂如羽毛", "树形飘逸", "观赏价值高"],
+          "parent_id": "sp-008"
+        },
+        {
+          "id": "cv-008-5",
+          "cultivar_name": "珊瑚阁",
+          "common_names": ["红枝垂枫"],
+          "distinctive_features": ["枝条下垂", "树形独特", "枝干红色"],
+          "parent_id": "sp-008"
+        }
+      ]
+    },
+    {
+      "id": "sp-009",
+      "scientific_name": "Pachira aquatica",
+      "common_names": ["发财树", "马拉巴栗", "瓜栗"],
+      "family": "锦葵科",
+      "category": "tree",
+      "summary": "发财树因寓意美好而广受欢迎，是常见的室内绿植。",
+      "description": "发财树原产于中美洲墨西哥地区，因其学名'Pachira'在中文里谐音'发材'而得名。树干膨大可储水，寓意财富积累。发财树是办公室和家庭常见的绿植，象征事业蒸蒸日上。",
+      "origin": "中美洲",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "low",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高2-3米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-009-1",
+          "cultivar_name": "辫子发财树",
+          "common_names": ["三辫发财树", "编艺发财树"],
+          "distinctive_features": ["树干编成辫子状", "造型独特", "最常见品种"],
+          "parent_id": "sp-009"
+        },
+        {
+          "id": "cv-009-2",
+          "cultivar_name": "单杆发财树",
+          "common_names": ["单干发财树"],
+          "distinctive_features": ["单一直立茎干", "顶部伞状树冠", "简洁大方"],
+          "parent_id": "sp-009"
+        },
+        {
+          "id": "cv-009-3",
+          "cultivar_name": "五辫发财树",
+          "common_names": ["五福发财树"],
+          "distinctive_features": ["五株编在一起", "寓意五福临门", "较为大型"],
+          "parent_id": "sp-009"
+        }
+      ]
+    },
+    {
+      "id": "sp-010",
+      "scientific_name": "Ficus elastica",
+      "common_names": ["橡皮树", "印度榕", "黑金刚"],
+      "family": "桑科",
+      "category": "tree",
+      "summary": "橡皮树叶大光亮，是经典的室内观叶植物。",
+      "description": "橡皮树原产于印度、缅甸和马来西亚等南亚地区。其叶片宽大椭圆形，革质有光泽，深绿色或带有紫红色。橡皮树生长较快，可长成大型乔木，是客厅和办公场所常见的绿植。",
+      "origin": "印度、缅甸、马来西亚",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高2-3米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-010-1",
+          "cultivar_name": "黑金刚",
+          "common_names": ["黑叶橡皮树"],
+          "distinctive_features": ["叶片深绿色近黑", "光泽度最高", "最经典品种"],
+          "parent_id": "sp-010"
+        },
+        {
+          "id": "cv-010-2",
+          "cultivar_name": "红关公",
+          "common_names": ["红叶橡皮树"],
+          "distinctive_features": ["嫩叶红色", "成叶边缘红色", "色彩对比强"],
+          "parent_id": "sp-010"
+        },
+        {
+          "id": "cv-010-3",
+          "cultivar_name": "花叶橡皮树",
+          "common_names": ["彩叶橡皮树", "斑叶橡皮树"],
+          "distinctive_features": ["叶片带有白色斑纹", "锦化品种", "观赏性高"],
+          "parent_id": "sp-010"
+        },
+        {
+          "id": "cv-010-4",
+          "cultivar_name": "小叶橡皮树",
+          "common_names": ["小叶印度榕"],
+          "distinctive_features": ["叶片较小", "株型紧凑", "适合小空间"],
+          "parent_id": "sp-010"
+        }
+      ]
+    },
+    {
+      "id": "sp-011",
+      "scientific_name": "Hoya carnosa",
+      "common_names": ["球兰", "毯兰", "章鱼兰"],
+      "family": "夹竹桃科",
+      "category": "flowering",
+      "summary": "球兰花如星星聚成球形，芳香浓郁，是藤本观花植物。",
+      "description": "球兰原产于中国南部、澳大利亚和亚洲热带地区。其花序呈球形，由数十朵小花组成，每朵小花形似五角星，粉色或白色，夜晚芳香浓郁。球兰是难得的既可观花又可观叶的藤本植物。",
+      "origin": "中国南部、澳大利亚",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "藤长可达数米",
+      "growth_rate": "medium",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-011-1",
+          "cultivar_name": "绿叶球兰",
+          "common_names": ["普通球兰"],
+          "distinctive_features": ["叶片绿色心形", "最常见品种", "适应性强"],
+          "parent_id": "sp-011"
+        },
+        {
+          "id": "cv-011-2",
+          "cultivar_name": "红叶球兰",
+          "common_names": ["锦色球兰"],
+          "distinctive_features": ["叶片边缘粉红或红色", "光照足时更艳", "观赏价值高"],
+          "parent_id": "sp-011"
+        },
+        {
+          "id": "cv-011-3",
+          "cultivar_name": "斑叶球兰",
+          "common_names": ["花叶球兰"],
+          "distinctive_features": ["叶片带有白色或黄色斑纹", "锦化品种", "稀有"],
+          "parent_id": "sp-011"
+        },
+        {
+          "id": "cv-011-4",
+          "cultivar_name": "心叶球兰",
+          "common_names": ["情人球兰"],
+          "distinctive_features": ["叶片心形", "花叶均美", "深受喜爱"],
+          "parent_id": "sp-011"
+        }
+      ]
+    },
+    {
+      "id": "sp-012",
+      "scientific_name": "Sansevieria trifasciata",
+      "common_names": ["虎皮兰", "虎尾兰", "蛇剑"],
+      "family": "天门冬科",
+      "category": "foliage",
+      "summary": "虎皮兰叶片如剑挺立，条纹似虎纹，是著名的空气净化植物。",
+      "description": "虎皮兰原产于西非热带地区，因其叶片挺拔如剑且带有黄色或白色横向条纹而得名。虎皮兰被认为是效率极高的空气净化植物，能在夜间释放氧气，非常适合放在卧室。",
+      "origin": "西非热带地区",
+      "light_requirement": "low_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-120厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-012-1",
+          "cultivar_name": "金边虎皮兰",
+          "common_names": ["金边虎尾兰"],
+          "distinctive_features": ["叶片边缘金黄色", "最常见品种", "寓意金玉满堂"],
+          "parent_id": "sp-012"
+        },
+        {
+          "id": "cv-012-2",
+          "cultivar_name": "银脉虎皮兰",
+          "common_names": ["白脉虎尾兰"],
+          "distinctive_features": ["叶片有白色横向纹", "形态独特", "较稀有"],
+          "parent_id": "sp-012"
+        },
+        {
+          "id": "cv-012-3",
+          "cultivar_name": "矮生虎皮兰",
+          "common_names": ["短叶虎尾兰", "小虎兰"],
+          "distinctive_features": ["株型矮小", "叶片短宽", "适合桌面"],
+          "parent_id": "sp-012"
+        },
+        {
+          "id": "cv-012-4",
+          "cultivar_name": "棒叶虎皮兰",
+          "common_names": ["圆叶虎尾兰", "筒叶虎尾兰"],
+          "distinctive_features": ["叶片圆柱形", "形似棍棒", "形态独特"],
+          "parent_id": "sp-012"
+        }
+      ]
+    },
+    {
+      "id": "sp-013",
+      "scientific_name": "Chlorophytum comosum",
+      "common_names": ["吊兰", "挂兰", "折鹤兰"],
+      "family": "天门冬科",
+      "category": "foliage",
+      "summary": "吊兰垂叶如兰，能在茎上长出小植株，是经典的悬挂植物。",
+      "description": "吊兰原产于非洲热带地区，因其叶姿优美、可以悬挂养护而得名。吊兰生长迅速，会在花茎上长出带有气生根的小植株，形似小吊兰，故名'吊兰'。吊兰被认为是优秀的空气净化植物。",
+      "origin": "非洲热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米，藤蔓可垂吊1米以上",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-013-1",
+          "cultivar_name": "金边吊兰",
+          "common_names": ["金边挂兰"],
+          "distinctive_features": ["叶片边缘金黄色", "最常见品种", "光照足时更艳"],
+          "parent_id": "sp-013"
+        },
+        {
+          "id": "cv-013-2",
+          "cultivar_name": "银心吊兰",
+          "common_names": ["银心挂兰"],
+          "distinctive_features": ["叶片中央银白色", "条纹清晰", "经典品种"],
+          "parent_id": "sp-013"
+        },
+        {
+          "id": "cv-013-3",
+          "cultivar_name": "全绿吊兰",
+          "common_names": ["青叶吊兰"],
+          "distinctive_features": ["叶片全绿色", "无条纹", "最原始品种"],
+          "parent_id": "sp-013"
+        },
+        {
+          "id": "cv-013-4",
+          "cultivar_name": "金心吊兰",
+          "common_names": ["中斑金心吊兰"],
+          "distinctive_features": ["叶片中央金黄色", "边缘绿色", "色彩对比强"],
+          "parent_id": "sp-013"
+        }
+      ]
+    },
+    {
+      "id": "sp-014",
+      "scientific_name": "Dracaena reflexa",
+      "common_names": ["幸福树", "菜豆树", "接骨木"],
+      "family": "天门冬科",
+      "category": "tree",
+      "summary": "幸福树枝叶繁茂，因寓意幸福美满而深受欢迎。",
+      "description": "幸福树原产于马达加斯加和印度洋岛屿，是一种常绿小乔木。其叶片呈披针形，翠绿有光泽，枝干直立。幸福树寓意家庭和睦、幸福美满，是常见的室内大型绿植。",
+      "origin": "马达加斯加",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高1.5-2.5米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-014-1",
+          "cultivar_name": "绿宝幸福树",
+          "common_names": ["绿宝"],
+          "distinctive_features": ["叶片全绿色", "生长较快", "最常见品种"],
+          "parent_id": "sp-014"
+        },
+        {
+          "id": "cv-014-2",
+          "cultivar_name": "金边幸福树",
+          "common_names": ["花叶幸福树"],
+          "distinctive_features": ["叶片边缘黄色", "锦化品种", "观赏性高"],
+          "parent_id": "sp-014"
+        },
+        {
+          "id": "cv-014-3",
+          "cultivar_name": "小幸福树",
+          "common_names": ["迷你幸福树"],
+          "distinctive_features": ["株型矮小", "适合桌面", "近年来流行"],
+          "parent_id": "sp-014"
+        }
+      ]
+    },
+    {
+      "id": "sp-015",
+      "scientific_name": "Kalanchoe blossfeldiana",
+      "common_names": ["长寿花", "伽蓝菜", "圣诞伽蓝菜"],
+      "family": "景天科",
+      "category": "flowering",
+      "summary": "长寿花花期长达数月，是著名的年宵花卉。",
+      "description": "长寿花原产于马达加斯加，是一种多年生肉质草本植物。其花色丰富，有红、粉、橙、黄、白等色，花期可从12月持续到次年4月，正值圣诞和春节，故名'圣诞伽蓝菜'。",
+      "origin": "马达加斯加",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高20-30厘米",
+      "growth_rate": "medium",
+      "blooming_season": "冬季至春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-015-1",
+          "cultivar_name": "重瓣长寿花",
+          "common_names": ["重瓣伽蓝菜"],
+          "distinctive_features": ["花瓣层层叠叠", "花型饱满", "最受欢迎"],
+          "parent_id": "sp-015"
+        },
+        {
+          "id": "cv-015-2",
+          "cultivar_name": "单瓣长寿花",
+          "common_names": ["单瓣伽蓝菜"],
+          "distinctive_features": ["花瓣单层", "花型简洁", "颜色鲜艳"],
+          "parent_id": "sp-015"
+        },
+        {
+          "id": "cv-015-3",
+          "cultivar_name": "宫灯长寿花",
+          "common_names": ["小宫灯"],
+          "distinctive_features": ["花朵下垂如宫灯", "形态独特", "近年来流行"],
+          "parent_id": "sp-015"
+        },
+        {
+          "id": "cv-015-4",
+          "cultivar_name": "变色长寿花",
+          "common_names": ["渐变长寿花"],
+          "distinctive_features": ["花色随时间变化", "同一植株多色", "新奇品种"],
+          "parent_id": "sp-015"
+        }
+      ]
+    },
+    {
+      "id": "sp-016",
+      "scientific_name": "Adiantum raddianum",
+      "common_names": ["铁线蕨", "少女的发丝"],
+      "family": "铁线蕨科",
+      "category": "fern",
+      "summary": "铁线蕨叶片如少女发丝，是最优雅的蕨类植物之一。",
+      "description": "铁线蕨广泛分布于世界各地温带和热带地区，因其叶柄细长如铁丝、叶形优美如少女秀发而得名。铁线蕨喜阴湿环境，忌阳光直射，是理想的室内观叶植物，适合放在浴室或阴湿角落。",
+      "origin": "全球温带及热带地区",
+      "light_requirement": "low_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 25,
+      "difficulty": 3,
+      "toxicity": "无毒",
+      "mature_size": "株高20-50厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-016-1",
+          "cultivar_name": "细叶铁线蕨",
+          "common_names": ["细叶铁线蕨"],
+          "distinctive_features": ["叶片更细裂", "形态飘逸", "最常见品种"],
+          "parent_id": "sp-016"
+        },
+        {
+          "id": "cv-016-2",
+          "cultivar_name": "圆叶铁线蕨",
+          "common_names": ["圆润铁线蕨"],
+          "distinctive_features": ["叶片较圆润", "裂叶较浅", "独特品种"],
+          "parent_id": "sp-016"
+        },
+        {
+          "id": "cv-016-3",
+          "cultivar_name": "碎叶铁线蕨",
+          "common_names": ["鸟巢铁线蕨"],
+          "distinctive_features": ["叶片深裂", "形如鸟巢", "观赏价值高"],
+          "parent_id": "sp-016"
+        }
+      ]
+    },
+    {
+      "id": "sp-017",
+      "scientific_name": "Nephrolepis exaltata",
+      "common_names": ["肾蕨", "蜈蚣草", "排草"],
+      "family": "肾蕨科",
+      "category": "fern",
+      "summary": "肾蕨叶片修长如羽毛，是最常见的室内蕨类植物。",
+      "description": "肾蕨原产于热带和亚热带地区，因其孢子囊群位于叶片背面、形状如肾而得名。肾蕨叶片丛生，修长优雅，垂吊时如绿色瀑布。肾蕨是净化空气的高手，能有效去除甲醛。",
+      "origin": "热带和亚热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 28,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高30-80厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-017-1",
+          "cultivar_name": "波斯顿蕨",
+          "common_names": ["波士顿蕨"],
+          "distinctive_features": ["叶片宽大下垂", "最常见品种", "适应性强"],
+          "parent_id": "sp-017"
+        },
+        {
+          "id": "cv-017-2",
+          "cultivar_name": "迷你波斯顿蕨",
+          "common_names": ["小波斯顿"],
+          "distinctive_features": ["株型紧凑", "适合桌面", "近年来流行"],
+          "parent_id": "sp-017"
+        },
+        {
+          "id": "cv-017-3",
+          "cultivar_name": "皱叶肾蕨",
+          "common_names": ["卷叶肾蕨"],
+          "distinctive_features": ["叶片边缘卷曲", "形态独特", "观赏价值高"],
+          "parent_id": "sp-017"
+        }
+      ]
+    },
+    {
+      "id": "sp-018",
+      "scientific_name": "Trachycarpus fortunei",
+      "common_names": ["棕榈", "棕榈树", "唐棕"],
+      "family": "棕榈科",
+      "category": "palm",
+      "summary": "棕榈树形优美，是常见的园林和室内观叶植物。",
+      "description": "棕榈原产于中国和日本，是棕榈科中最常见的品种之一。棕榈树干粗壮外包棕皮，叶片如掌状展开，形态优雅。棕榈寿命长，适应性强，既可地栽也可大型盆栽。",
+      "origin": "中国、日本",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高5-15米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-018-1",
+          "cultivar_name": "普通棕榈",
+          "common_names": ["中华棕榈"],
+          "distinctive_features": ["最常见品种", "适应性强", "生长较慢"],
+          "parent_id": "sp-018"
+        },
+        {
+          "id": "cv-018-2",
+          "cultivar_name": "黄棕榈",
+          "common_names": ["金棕榈"],
+          "distinctive_features": ["叶柄黄色", "整体偏黄", "观赏价值高"],
+          "parent_id": "sp-018"
+        },
+        {
+          "id": "cv-018-3",
+          "cultivar_name": "棕竹",
+          "common_names": ["矮棕竹"],
+          "distinctive_features": ["株型较矮", "叶片细裂", "适合室内"],
+          "parent_id": "sp-018"
+        }
+      ]
+    },
+    {
+      "id": "sp-019",
+      "scientific_name": "Ocimum basilicum",
+      "common_names": ["罗勒", "九层塔", "圣罗勒"],
+      "family": "唇形科",
+      "category": "herb",
+      "summary": "罗勒是著名的香草植物，叶片芳香可入菜。",
+      "description": "罗勒原产于印度和热带亚洲地区，是一种一年生或多年生草本植物。罗勒叶片带有独特的香气，是意大利料理和东南亚料理中不可或缺的香草。罗勒还有一些药用价值，可缓解头痛和消化不良。",
+      "origin": "印度、热带亚洲",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-019-1",
+          "cultivar_name": "甜罗勒",
+          "common_names": ["大叶罗勒"],
+          "distinctive_features": ["叶片较大", "香气温和", "最适合食用"],
+          "parent_id": "sp-019"
+        },
+        {
+          "id": "cv-019-2",
+          "cultivar_name": "紫罗勒",
+          "common_names": ["紫叶罗勒"],
+          "distinctive_features": ["叶片紫红色", "观赏食用兼备", "味道较浓"],
+          "parent_id": "sp-019"
+        },
+        {
+          "id": "cv-019-3",
+          "cultivar_name": "柠檬罗勒",
+          "common_names": ["柠檬香罗勒"],
+          "distinctive_features": ["带有柠檬香气", "叶片较尖", "适合泡茶"],
+          "parent_id": "sp-019"
+        },
+        {
+          "id": "cv-019-4",
+          "cultivar_name": "九层塔",
+          "common_names": ["台湾罗勒"],
+          "distinctive_features": ["茎部紫红", "香气浓郁", "台菜常用"],
+          "parent_id": "sp-019"
+        }
+      ]
+    },
+    {
+      "id": "sp-020",
+      "scientific_name": "Caladium bicolor",
+      "common_names": ["彩叶芋", "花叶芋", "五彩芋"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "彩叶芋叶片色彩斑斓如彩绘，是观叶植物中的调色板。",
+      "description": "彩叶芋原产于南美洲亚马逊流域，是著名的观叶植物。其叶片硕大如心形或箭头形，颜色丰富多彩，有红、粉、白、绿等多种颜色的斑纹和渐变。彩叶芋是夏秋季节的重要观赏植物。",
+      "origin": "南美洲亚马逊流域",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 32,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-020-1",
+          "cultivar_name": "小粉衣",
+          "common_names": ["粉红彩叶芋"],
+          "distinctive_features": ["叶片粉红色为主", "边缘绿色", "经典品种"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-2",
+          "cultivar_name": "小红",
+          "common_names": ["红色彩叶芋"],
+          "distinctive_features": ["叶片大红色斑块", "色彩鲜艳", "最受欢迎"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-3",
+          "cultivar_name": "白鹭",
+          "common_names": ["白叶彩叶芋"],
+          "distinctive_features": ["叶片大部分白色", "叶脉绿色", "清雅脱俗"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-4",
+          "cultivar_name": "夕阳",
+          "common_names": ["夕阳彩叶芋"],
+          "distinctive_features": ["红橙黄渐变", "如夕阳色彩", "状态最美"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-5",
+          "cultivar_name": "绿萝白",
+          "common_names": ["白脉绿彩叶芋"],
+          "distinctive_features": ["绿色叶片白色叶脉", "对比清晰", "独特品种"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-6",
+          "cultivar_name": "红骑士",
+          "common_names": ["Red Knight"],
+          "distinctive_features": ["叶片深红色", "边缘绿色", "色彩对比强烈"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-7",
+          "cultivar_name": "白色圣诞",
+          "common_names": ["White Christmas"],
+          "distinctive_features": ["叶片白色为主", "绿色叶脉清晰", "清雅大方"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-8",
+          "cultivar_name": "佛罗里达幽灵",
+          "common_names": ["Florida Ghost"],
+          "distinctive_features": ["叶片粉白色", "如幽灵般飘逸", "稀有品种"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-9",
+          "cultivar_name": "桃金娘",
+          "common_names": ["Pink Gem"],
+          "distinctive_features": ["叶片粉红色", "色彩柔和", "如宝石般珍贵"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-10",
+          "cultivar_name": "蒙德里安",
+          "common_names": ["Mondrian"],
+          "distinctive_features": ["红白绿三色块状分布", "如抽象画作", "艺术感强"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-11",
+          "cultivar_name": "黄金雨",
+          "common_names": ["Golden Rain"],
+          "distinctive_features": ["叶片金黄色斑块", "如雨点洒落", "明亮耀眼"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-12",
+          "cultivar_name": "紫蝶",
+          "common_names": ["Purple蝶"],
+          "distinctive_features": ["叶片紫红色", "形状如蝶", "优雅灵动"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-13",
+          "cultivar_name": "红苹果",
+          "common_names": ["Red Apple"],
+          "distinctive_features": ["叶片粉红色如苹果", "圆润可爱", "少女心十足"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-14",
+          "cultivar_name": "草莓春天",
+          "common_names": ["Strawberry Spring"],
+          "distinctive_features": ["粉红带着红色斑点", "如草莓般甜美", "春季代表品种"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-15",
+          "cultivar_name": "甜心",
+          "common_names": ["Sweetheart"],
+          "distinctive_features": ["粉白渐变", "中心红色", "浪漫甜蜜"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-16",
+          "cultivar_name": "幻想",
+          "common_names": ["Fantasy"],
+          "distinctive_features": ["叶片形态多变", "色彩梦幻", "变化丰富"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-17",
+          "cultivar_name": "月光",
+          "common_names": ["Moonlight"],
+          "distinctive_features": ["叶片浅绿色近白", "如月光洒落", "清新淡雅"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-18",
+          "cultivar_name": "珊瑚",
+          "common_names": ["Coral"],
+          "distinctive_features": ["珊瑚色叶片", "橙红渐变", "热带风情"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-19",
+          "cultivar_name": "圣诞红",
+          "common_names": ["Christmas Red"],
+          "distinctive_features": ["火红叶片", "节庆气氛", "冬季主打"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-20",
+          "cultivar_name": "彩霞",
+          "common_names": ["Rosy Cloud"],
+          "distinctive_features": ["粉紫橙渐变如彩霞", "如梦似幻", "晚霞色彩"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-21",
+          "cultivar_name": "兰花",
+          "common_names": ["Orchid"],
+          "distinctive_features": ["淡粉白色", "气质高雅", "如兰花般优雅"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-22",
+          "cultivar_name": "芒果",
+          "common_names": ["Mango"],
+          "distinctive_features": ["金黄色主调", "如芒果般诱人", "明亮温暖"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-23",
+          "cultivar_name": "冰淇淋",
+          "common_names": ["Ice Cream"],
+          "distinctive_features": ["白粉渐变如冰淇淋", "夏季清凉感", "甜美可人"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-24",
+          "cultivar_name": "粉红飞溅",
+          "common_names": ["Pink Splash"],
+          "distinctive_features": ["叶片粉色带白色斑点飞溅", "如粉色颜料溅洒", "活泼跳跃"],
+          "parent_id": "sp-020"
+        },
+        {
+          "id": "cv-020-25",
+          "cultivar_name": "红酒飞溅",
+          "common_names": ["Red Wine Splash"],
+          "distinctive_features": ["深红色如红酒飞溅", "叶片中央红色蔓延", "成熟优雅"],
+          "parent_id": "sp-020"
+        }
+      ]
+    },
+    {
+      "id": "sp-021",
+      "scientific_name": "Schefflera arboricola",
+      "common_names": ["鹅掌柴", "鸭脚木", "招财树"],
+      "family": "五加科",
+      "category": "tree",
+      "summary": "鹅掌柴叶片如鸭掌，寓意八方来财，是常见的招财绿植。",
+      "description": "鹅掌柴原产于中国南部、大洋洲和太平洋岛屿，因其叶片形似鸭掌而得名。鹅掌柴叶片呈掌状复叶，小叶椭圆形，革质有光泽。鹅掌柴是重要的室内绿植，被认为可以招财进宝。",
+      "origin": "中国南部、大洋洲",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高1-3米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-021-1",
+          "cultivar_name": "绿叶鹅掌柴",
+          "common_names": ["普通鹅掌柴"],
+          "distinctive_features": ["叶片全绿色", "最常见品种", "适应性强"],
+          "parent_id": "sp-021"
+        },
+        {
+          "id": "cv-021-2",
+          "cultivar_name": "花叶鹅掌柴",
+          "common_names": ["斑叶鹅掌柴", "黄金鹅掌柴"],
+          "distinctive_features": ["叶片有黄色斑纹", "锦化品种", "寓意更好"],
+          "parent_id": "sp-021"
+        },
+        {
+          "id": "cv-021-3",
+          "cultivar_name": "迷你鹅掌柴",
+          "common_names": ["小叶鹅掌柴"],
+          "distinctive_features": ["株型紧凑", "叶片较小", "适合桌面"],
+          "parent_id": "sp-021"
+        }
+      ]
+    },
+    {
+      "id": "sp-022",
+      "scientific_name": "Anthurium andraeanum",
+      "common_names": ["红掌", "花烛", "安祖花"],
+      "family": "天南星科",
+      "category": "flowering",
+      "summary": "红掌佛焰苞红艳似心形，是重要的切花和盆花材料。",
+      "description": "红掌原产于哥伦比亚和厄瓜多尔等南美洲国家，因其佛焰苞红艳似心形、花序如蜡烛而得名。红掌花期极长，单朵花可维持数月，是重要的观赏花卉，也是常见的年宵花卉。",
+      "origin": "哥伦比亚、厄瓜多尔",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高40-60厘米",
+      "growth_rate": "medium",
+      "blooming_season": "全年可开花",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-022-1",
+          "cultivar_name": "大红掌",
+          "common_names": ["红色花烛"],
+          "distinctive_features": ["佛焰苞大红色", "最经典品种", "年宵花主力"],
+          "parent_id": "sp-022"
+        },
+        {
+          "id": "cv-022-2",
+          "cultivar_name": "粉掌",
+          "common_names": ["粉色花烛"],
+          "distinctive_features": ["佛焰苞粉红色", "清雅柔和", "受欢迎品种"],
+          "parent_id": "sp-022"
+        },
+        {
+          "id": "cv-022-3",
+          "cultivar_name": "白掌",
+          "common_names": ["白色花烛"],
+          "distinctive_features": ["佛焰苞白色", "花序黄色", "简洁高雅"],
+          "parent_id": "sp-022"
+        },
+        {
+          "id": "cv-022-4",
+          "cultivar_name": "绿掌",
+          "common_names": ["绿色花烛"],
+          "distinctive_features": ["佛焰苞绿色", "独特少见", "新奇品种"],
+          "parent_id": "sp-022"
+        }
+      ]
+    },
+    {
+      "id": "sp-023",
+      "scientific_name": "Zamioculcas zamiifolia",
+      "common_names": ["金钱树", "泽米芋", "扎米树"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "金钱树叶形如钱币，寓意财源滚滚，是耐阴的室内绿植。",
+      "description": "金钱树原产于非洲东部肯尼亚和坦桑尼亚等地，因其叶片圆形如硬币而得名。金钱树茎干粗壮能储水，极耐阴且耐旱，是最适合新手养的室内绿植之一。金钱树被认为可以招财进宝。",
+      "origin": "非洲东部",
+      "light_requirement": "low_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高40-80厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-023-1",
+          "cultivar_name": "普通金钱树",
+          "common_names": ["泽米芋"],
+          "distinctive_features": ["叶片深绿色", "最常见品种", "极易养护"],
+          "parent_id": "sp-023"
+        },
+        {
+          "id": "cv-023-2",
+          "cultivar_name": "黄斑金钱树",
+          "common_names": ["锦化金钱树"],
+          "distinctive_features": ["叶片带有黄色斑纹", "锦化品种", "较为稀有"],
+          "parent_id": "sp-023"
+        },
+        {
+          "id": "cv-023-3",
+          "cultivar_name": "迷你金钱树",
+          "common_names": ["小金钱树"],
+          "distinctive_features": ["株型矮小紧凑", "适合桌面", "生长极慢"],
+          "parent_id": "sp-023"
+        }
+      ]
+    },
+    {
+      "id": "sp-024",
+      "scientific_name": "Aspidistra elatior",
+      "common_names": ["蜘蛛抱蛋", "一叶兰", "铁草"],
+      "family": "天门冬科",
+      "category": "foliage",
+      "summary": "蜘蛛抱蛋极其耐阴耐旱，是最难养死的室内植物之一。",
+      "description": "蜘蛛抱蛋原产于日本和中国，因其花朵贴近地面开放、形似蜘蛛抱卵而得名。蜘蛛抱蛋叶片修长浓绿，极耐阴耐旱，曾经是欧洲维多利亚时代最受欢迎的室内植物之一。",
+      "origin": "日本、中国",
+      "light_requirement": "low_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高40-60厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-024-1",
+          "cultivar_name": "普通一叶兰",
+          "common_names": ["一叶兰"],
+          "distinctive_features": ["叶片全绿色", "最常见品种", "极耐阴"],
+          "parent_id": "sp-024"
+        },
+        {
+          "id": "cv-024-2",
+          "cultivar_name": "金线一叶兰",
+          "common_names": ["花叶一叶兰"],
+          "distinctive_features": ["叶片有黄色条纹", "锦化品种", "观赏价值高"],
+          "parent_id": "sp-024"
+        },
+        {
+          "id": "cv-024-3",
+          "cultivar_name": "白斑一叶兰",
+          "common_names": ["锦化一叶兰"],
+          "distinctive_features": ["叶片有白色斑点", "变异品种", "较为稀有"],
+          "parent_id": "sp-024"
+        }
+      ]
+    },
+    {
+      "id": "sp-025",
+      "scientific_name": "Fittonia albivenis",
+      "common_names": ["网纹草", "费通草", "银网草"],
+      "family": "爵床科",
+      "category": "foliage",
+      "summary": "网纹草叶片网纹精美，是最小的观叶植物之一。",
+      "description": "网纹草原产于南美洲秘鲁等地的热带雨林，因其叶片上有精美的白色或红色网状叶脉而得名。网纹草株型小巧，叶色鲜艳，是理想的桌面小盆栽。网纹草喜阴湿，忌阳光直射。",
+      "origin": "秘鲁等南美洲热带地区",
+      "light_requirement": "low_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 28,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高10-20厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-025-1",
+          "cultivar_name": "白网纹草",
+          "common_names": ["银网草"],
+          "distinctive_features": ["叶脉白色", "最经典品种", "需要高湿度"],
+          "parent_id": "sp-025"
+        },
+        {
+          "id": "cv-025-2",
+          "cultivar_name": "红网纹草",
+          "common_names": ["红网草"],
+          "distinctive_features": ["叶脉粉红或红色", "色彩鲜艳", "最受喜爱"],
+          "parent_id": "sp-025"
+        },
+        {
+          "id": "cv-025-3",
+          "cultivar_name": "小斑马",
+          "common_names": ["小斑马网纹草"],
+          "distinctive_features": ["叶片小而有白斑", "紧凑株型", "适合微景观"],
+          "parent_id": "sp-025"
+        }
+      ]
+    },
+    {
+      "id": "sp-026",
+      "scientific_name": "Peperomia tetraphylla",
+      "common_names": ["豆瓣绿", "碧玉", "小碧玉"],
+      "family": "胡椒科",
+      "category": "foliage",
+      "summary": "豆瓣绿株型小巧叶片如豆瓣，是理想的桌面绿植。",
+      "description": "豆瓣绿原产于热带和亚热带地区，因其叶片圆形如豆瓣而得名。豆瓣绿株型小巧紧凑，叶片肉质厚实，形态优雅。豆瓣绿养护简单，繁殖容易，是新手入门的理想选择。",
+      "origin": "热带和亚热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 28,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高15-30厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-026-1",
+          "cultivar_name": "普通豆瓣绿",
+          "common_names": ["豆瓣绿"],
+          "distinctive_features": ["叶片绿色圆形", "最常见品种", "极易养护"],
+          "parent_id": "sp-026"
+        },
+        {
+          "id": "cv-026-2",
+          "cultivar_name": "斑叶豆瓣绿",
+          "common_names": ["花叶豆瓣绿"],
+          "distinctive_features": ["叶片有黄白色斑纹", "锦化品种", "观赏性高"],
+          "parent_id": "sp-026"
+        },
+        {
+          "id": "cv-026-3",
+          "cultivar_name": "红叶豆瓣绿",
+          "common_names": ["紫叶豆瓣绿"],
+          "distinctive_features": ["叶片边缘紫红色", "茎干红色", "色彩独特"],
+          "parent_id": "sp-026"
+        },
+        {
+          "id": "cv-026-4",
+          "cultivar_name": "皱叶豆瓣绿",
+          "common_names": ["西瓜皮豆瓣绿"],
+          "distinctive_features": ["叶片有褶皱纹理", "形似西瓜皮", "独特品种"],
+          "parent_id": "sp-026"
+        }
+      ]
+    },
+    {
+      "id": "sp-027",
+      "scientific_name": "Crassula ovata",
+      "common_names": ["玉树", "燕子掌", "景天树"],
+      "family": "景天科",
+      "category": "succulent",
+      "summary": "玉树叶片肥厚如玉石，是最容易养成老桩的多肉植物。",
+      "description": "玉树原产于南非，因其叶片肥厚圆润如玉石而得名。玉树茎干粗壮木质化，可养成优美的老桩盆景。玉树寿命极长，民间有'玉树临风'的说法，是寓意吉祥的室内绿植。",
+      "origin": "南非",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高可达1-2米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-027-1",
+          "cultivar_name": "普通玉树",
+          "common_names": ["玉树"],
+          "distinctive_features": ["叶片绿色", "最常见品种", "可养成老桩"],
+          "parent_id": "sp-027"
+        },
+        {
+          "id": "cv-027-2",
+          "cultivar_name": "黄金玉树",
+          "common_names": ["金叶玉树"],
+          "distinctive_features": ["叶片金黄色", "光照足时更艳", "寓意好"],
+          "parent_id": "sp-027"
+        },
+        {
+          "id": "cv-027-3",
+          "cultivar_name": "筒叶玉树",
+          "common_names": ["胡蝶玉树"],
+          "distinctive_features": ["叶片圆柱形", "形似蝴蝶", "形态独特"],
+          "parent_id": "sp-027"
+        },
+        {
+          "id": "cv-027-4",
+          "cultivar_name": "落日之雁",
+          "common_names": ["花月锦"],
+          "distinctive_features": ["叶片有三色", "绿黄粉相间", "观赏价值高"],
+          "parent_id": "sp-027"
+        }
+      ]
+    },
+    {
+      "id": "sp-028",
+      "scientific_name": "Aloe vera",
+      "common_names": ["芦荟", "翠叶芦荟", "龙角"],
+      "family": "百合科",
+      "category": "succulent",
+      "summary": "芦荟叶片凝胶可护肤消炎，是著名的药用和观赏多肉植物。",
+      "description": "芦荟原产于阿拉伯半岛，是世界上最著名的多功能植物。芦荟叶片肥厚多汁，凝胶富含营养成分，具有护肤、消炎、修复等功效。芦荟生命力顽强，是适合新手的理想植物。",
+      "origin": "阿拉伯半岛",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-028-1",
+          "cultivar_name": "中国芦荟",
+          "common_names": ["中华芦荟"],
+          "distinctive_features": ["叶片带有白色斑纹", "凝胶较多", "药用价值高"],
+          "parent_id": "sp-028"
+        },
+        {
+          "id": "cv-028-2",
+          "cultivar_name": "木立芦荟",
+          "common_names": ["树芦荟"],
+          "distinctive_features": ["茎干直立", "株型呈树形", "可长成小树"],
+          "parent_id": "sp-028"
+        },
+        {
+          "id": "cv-028-3",
+          "cultivar_name": "皂质芦荟",
+          "common_names": ["皂芦荟"],
+          "distinctive_features": ["叶片有白色斑点", "茎横向生长", "观赏性强"],
+          "parent_id": "sp-028"
+        },
+        {
+          "id": "cv-028-4",
+          "cultivar_name": "不夜城",
+          "common_names": ["芦荟sp"],
+          "distinctive_features": ["叶片边缘有红色锯齿", "形态美观", "小型品种"],
+          "parent_id": "sp-028"
+        }
+      ]
+    },
+    {
+      "id": "sp-029",
+      "scientific_name": "Ficus benjamina",
+      "common_names": ["垂榕", "垂叶榕", "小叶榕"],
+      "family": "桑科",
+      "category": "tree",
+      "summary": "垂榕枝叶下垂如瀑布，是常见的室内观叶乔木。",
+      "description": "垂榕原产于南亚和东南亚热带地区，因其枝条下垂、叶片飘逸而得名。垂榕叶片革质有光泽，树形优美，是办公室和家庭常见的绿植。垂榕对空气中的甲醛和苯有较好的净化效果。",
+      "origin": "南亚、东南亚",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高1.5-2.5米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-029-1",
+          "cultivar_name": "普通垂榕",
+          "common_names": ["垂叶榕"],
+          "distinctive_features": ["叶片深绿色", "最常见品种", "枝条下垂"],
+          "parent_id": "sp-029"
+        },
+        {
+          "id": "cv-029-2",
+          "cultivar_name": "黄金垂榕",
+          "common_names": ["花叶垂榕"],
+          "distinctive_features": ["叶片有黄色斑纹", "锦化品种", "观赏价值高"],
+          "parent_id": "sp-029"
+        },
+        {
+          "id": "cv-029-3",
+          "cultivar_name": "星光垂榕",
+          "common_names": ["斑叶垂榕"],
+          "distinctive_features": ["叶片有白色斑点", "个体差异大", "较为稀有"],
+          "parent_id": "sp-029"
+        }
+      ]
+    },
+    {
+      "id": "sp-030",
+      "scientific_name": "Rhododendron simsii",
+      "common_names": ["杜鹃", "映山红", "比利时杜鹃"],
+      "family": "杜鹃花科",
+      "category": "flowering",
+      "summary": "杜鹃花繁色艳，是中国十大名花之一。",
+      "description": "杜鹃花原产于中国，广泛分布于东亚和东南亚地区。杜鹃花花色丰富，有红、粉、白、紫等色，花期集中在春季。杜鹃花是中国的传统名花，也是世界四大高山花卉之一。",
+      "origin": "中国、东亚",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 5,
+      "temperature_max": 25,
+      "difficulty": 3,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高50-200厘米",
+      "growth_rate": "medium",
+      "blooming_season": "春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-030-1",
+          "cultivar_name": "普通杜鹃",
+          "common_names": ["映山红"],
+          "distinctive_features": ["单瓣红花", "野生品种", "花量丰富"],
+          "parent_id": "sp-030"
+        },
+        {
+          "id": "cv-030-2",
+          "cultivar_name": "比利时杜鹃",
+          "common_names": ["四季杜鹃"],
+          "distinctive_features": ["重瓣品种", "花期较长", "盆栽为主"],
+          "parent_id": "sp-030"
+        },
+        {
+          "id": "cv-030-3",
+          "cultivar_name": "西鹃",
+          "common_names": ["西洋杜鹃"],
+          "distinctive_features": ["花朵大而重瓣", "色彩丰富", "观赏性最高"],
+          "parent_id": "sp-030"
+        },
+        {
+          "id": "cv-030-4",
+          "cultivar_name": "东鹃",
+          "common_names": ["日本杜鹃"],
+          "distinctive_features": ["花小而多", "较为耐寒", "春季先花后叶"],
+          "parent_id": "sp-030"
+        },
+        {
+          "id": "cv-030-5",
+          "cultivar_name": "高山杜鹃",
+          "common_names": [" Alpine Rhododendron"],
+          "distinctive_features": ["株型矮小", "花朵密集", "适合高山气候"],
+          "parent_id": "sp-030"
+        }
+      ]
+    },
+    {
+      "id": "sp-031",
+      "scientific_name": "Dieffenbachia seguine",
+      "common_names": ["万年青", "黛粉叶", "花叶万年青"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "万年青叶片斑纹美丽，但汁液有毒需小心。",
+      "description": "万年青原产于南美洲热带地区，因其叶片色彩斑斓、寓意万年长青而得名。万年青叶片宽大，带有白色或黄色斑纹，是著名的观叶植物。但其汁液有毒，误食会引起口腔不适。",
+      "origin": "南美洲热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒，汁液有毒",
+      "mature_size": "株高50-150厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-031-1",
+          "cultivar_name": "绿叶万年青",
+          "common_names": ["普通万年青"],
+          "distinctive_features": ["叶片绿色为主", "最常见品种", "适应性强"],
+          "parent_id": "sp-031"
+        },
+        {
+          "id": "cv-031-2",
+          "cultivar_name": "银皇后",
+          "common_names": ["白斑万年青"],
+          "distinctive_features": ["叶片有白色斑点", "对比清晰", "经典品种"],
+          "parent_id": "sp-031"
+        },
+        {
+          "id": "cv-031-3",
+          "cultivar_name": "芭提雅",
+          "common_names": ["黄斑万年青"],
+          "distinctive_features": ["叶片黄色斑纹多", "色彩明亮", "观赏价值高"],
+          "parent_id": "sp-031"
+        }
+      ]
+    },
+    {
+      "id": "sp-032",
+      "scientific_name": "Alocasia amazonica",
+      "common_names": ["滴水观音", "海芋", "姑婆芋"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "滴水观音叶片如箭如盾，形态优美，是网红观叶植物。",
+      "description": "滴水观音原产于东南亚热带地区，因其在潮湿环境中叶尖会滴水而得名。滴水观音叶片巨大呈箭头状或盾状，叶脉清晰如模具压制，形态极具观赏价值，是近年来极受欢迎的网红植物。",
+      "origin": "东南亚热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 30,
+      "difficulty": 3,
+      "toxicity": "对猫狗有毒，汁液有毒",
+      "mature_size": "株高50-100厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-032-1",
+          "cultivar_name": "普通滴水观音",
+          "common_names": ["海芋"],
+          "distinctive_features": ["叶片深绿色", "叶脉白色", "最常见品种"],
+          "parent_id": "sp-032"
+        },
+        {
+          "id": "cv-032-2",
+          "cultivar_name": "黑观音",
+          "common_names": ["黑叶海芋"],
+          "distinctive_features": ["叶片近黑色", "叶脉银白", "神秘高贵"],
+          "parent_id": "sp-032"
+        },
+        {
+          "id": "cv-032-3",
+          "cultivar_name": "白观音",
+          "common_names": ["白叶海芋"],
+          "distinctive_features": ["叶片大部分白色", "叶脉绿色", "极其稀有"],
+          "parent_id": "sp-032"
+        },
+        {
+          "id": "cv-032-4",
+          "cultivar_name": "绿天鹅",
+          "common_names": ["天鹅绒海芋"],
+          "distinctive_features": ["叶片有天鹅绒质感", "深绿色", "网红品种"],
+          "parent_id": "sp-032"
+        }
+      ]
+    },
+    {
+      "id": "sp-033",
+      "scientific_name": "Saintpaulia ionantha",
+      "common_names": ["非洲紫罗兰", "非洲堇", "圣保罗花"],
+      "family": "苦苣苔科",
+      "category": "flowering",
+      "summary": "非洲紫罗兰花期全年不断，是室内花卉之王。",
+      "description": "非洲紫罗兰原产于东非坦桑尼亚和肯尼亚等地区，因其花色紫罗兰色而得名。非洲紫罗兰植株小巧玲珑，花色丰富多样，花期极长，是世界著名的室内观赏花卉。",
+      "origin": "东非（坦桑尼亚、肯尼亚）",
+      "light_requirement": "low_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 25,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高10-15厘米",
+      "growth_rate": "slow",
+      "blooming_season": "全年可开花",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-033-1",
+          "cultivar_name": "单瓣紫罗兰",
+          "common_names": ["单瓣非洲紫罗兰"],
+          "distinctive_features": ["花瓣单层", "花型简洁", "经典品种"],
+          "parent_id": "sp-033"
+        },
+        {
+          "id": "cv-033-2",
+          "cultivar_name": "重瓣紫罗兰",
+          "common_names": ["重瓣非洲紫罗兰"],
+          "distinctive_features": ["花瓣层层叠叠", "花型饱满", "最受欢迎"],
+          "parent_id": "sp-033"
+        },
+        {
+          "id": "cv-033-3",
+          "cultivar_name": "迷你紫罗兰",
+          "common_names": ["微型非洲紫罗兰"],
+          "distinctive_features": ["株型极小", "适合拇指盆栽", "近年来流行"],
+          "parent_id": "sp-033"
+        },
+        {
+          "id": "cv-033-4",
+          "cultivar_name": "斑叶紫罗兰",
+          "common_names": ["花叶非洲紫罗兰"],
+          "distinctive_features": ["叶片有黄白色斑纹", "花叶俱美", "变异品种"],
+          "parent_id": "sp-033"
+        }
+      ]
+    },
+    {
+      "id": "sp-034",
+      "scientific_name": "Cyclamen persicum",
+      "common_names": ["仙客来", "兔耳花", "兔子花"],
+      "family": "报春花科",
+      "category": "flowering",
+      "summary": "仙客来花形如兔耳，是重要的年宵花卉。",
+      "description": "仙客来原产于地中海地区和伊朗等地，因其花形如兔耳且名称'Cyclamen'谐音'仙客来'而得名。仙客来花色丰富，有红、粉、白、紫等色，花期集中在冬春季，是重要的年宵花卉。",
+      "origin": "地中海地区、伊朗",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 20,
+      "difficulty": 3,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高20-30厘米",
+      "growth_rate": "medium",
+      "blooming_season": "冬春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-034-1",
+          "cultivar_name": "大花仙客来",
+          "common_names": ["大花型"],
+          "distinctive_features": ["花朵较大", "花瓣宽短", "最常见品种"],
+          "parent_id": "sp-034"
+        },
+        {
+          "id": "cv-034-2",
+          "cultivar_name": "中花仙客来",
+          "common_names": ["中花型"],
+          "distinctive_features": ["花型中等", "较为精致", "适合盆栽"],
+          "parent_id": "sp-034"
+        },
+        {
+          "id": "cv-034-3",
+          "cultivar_name": "小花仙客来",
+          "common_names": ["迷你仙客来"],
+          "distinctive_features": ["花朵较小", "株型紧凑", "适合窗台"],
+          "parent_id": "sp-034"
+        },
+        {
+          "id": "cv-034-4",
+          "cultivar_name": "皱边仙客来",
+          "common_names": ["卷边仙客来"],
+          "distinctive_features": ["花瓣边缘卷曲", "花型独特", "较为名贵"],
+          "parent_id": "sp-034"
+        }
+      ]
+    },
+    {
+      "id": "sp-035",
+      "scientific_name": "Citrus limon",
+      "common_names": ["柠檬树", "柠檬", "洋柠檬"],
+      "family": "芸香科",
+      "category": "tree",
+      "summary": "柠檬树可观果可闻香，是著名的果树和观赏植物。",
+      "description": "柠檬树原产于南亚，是世界上最著名的柑橘类果树之一。柠檬树四季常绿，叶片带有芳香，花朵洁白清香，果实黄色可食用。在温带地区，柠檬树常作为室内观果植物养护。",
+      "origin": "南亚",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高1-3米",
+      "growth_rate": "medium",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-035-1",
+          "cultivar_name": "尤力克柠檬",
+          "common_names": ["美国柠檬"],
+          "distinctive_features": ["果实椭圆形", "果汁率高", "最常见品种"],
+          "parent_id": "sp-035"
+        },
+        {
+          "id": "cv-035-2",
+          "cultivar_name": "香水柠檬",
+          "common_names": ["香柠檬"],
+          "distinctive_features": ["果实较圆", "香气浓郁", "无核或少量核"],
+          "parent_id": "sp-035"
+        },
+        {
+          "id": "cv-035-3",
+          "cultivar_name": "青柠檬",
+          "common_names": ["青柠"],
+          "distinctive_features": ["成熟时果皮仍绿", "酸味较重", "东南亚常用"],
+          "parent_id": "sp-035"
+        },
+        {
+          "id": "cv-035-4",
+          "cultivar_name": "手指柠檬",
+          "common_names": ["澳洲指橙"],
+          "distinctive_features": ["果实手指形", "果肉鱼子酱状", "新奇品种"],
+          "parent_id": "sp-035"
+        }
+      ]
+    },
+    {
+      "id": "sp-036",
+      "scientific_name": "Portulaca grandiflora",
+      "common_names": ["太阳花", "松叶牡丹", "半支莲"],
+      "family": "马齿苋科",
+      "category": "flowering",
+      "summary": "太阳花见阳光而开，是最容易养活的草本花卉。",
+      "description": "太阳花原产于南美洲巴西等地，因其只在阳光下开放而得名。太阳花叶片肉质如松针，花朵色彩丰富，有红、粉、黄、白、橙等色。太阳花极其耐旱，是阳台和窗台的理想花卉。",
+      "origin": "南美洲巴西",
+      "light_requirement": "direct_sun",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 40,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高10-30厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-036-1",
+          "cultivar_name": "单瓣太阳花",
+          "common_names": ["单瓣太阳花"],
+          "distinctive_features": ["花瓣单层", "花型简洁", "结实率高"],
+          "parent_id": "sp-036"
+        },
+        {
+          "id": "cv-036-2",
+          "cultivar_name": "重瓣太阳花",
+          "common_names": ["松叶牡丹"],
+          "distinctive_features": ["花瓣层层叠叠", "形似牡丹", "最受欢迎"],
+          "parent_id": "sp-036"
+        },
+        {
+          "id": "cv-036-3",
+          "cultivar_name": "彩漂太阳花",
+          "common_names": ["条纹太阳花"],
+          "distinctive_features": ["花瓣有条纹或渐变", "色彩丰富", "变异品种"],
+          "parent_id": "sp-036"
+        },
+        {
+          "id": "cv-036-4",
+          "cultivar_name": "宿根太阳花",
+          "common_names": ["阔叶太阳花"],
+          "distinctive_features": ["叶片较宽", "可多年生", "生命力强"],
+          "parent_id": "sp-036"
+        }
+      ]
+    },
+    {
+      "id": "sp-037",
+      "scientific_name": "Pelargonium hortorum",
+      "common_names": ["天竺葵", "绣球花", "洋葵"],
+      "family": "牻牛儿苗科",
+      "category": "flowering",
+      "summary": "天竺葵花团锦簇，是最常见的阳台花卉之一。",
+      "description": "天竺葵原产于南非，因其花序如绣球而得名'绣球花'。天竺葵叶片圆形带毛，边缘有锯齿，花色丰富。天竺葵是欧洲最常见的阳台花卉，在温带地区可作为室内花卉越冬。",
+      "origin": "南非",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-037-1",
+          "cultivar_name": "大花天竺葵",
+          "common_names": ["洋绣球"],
+          "distinctive_features": ["花大色艳", "最常见品种", "适合阳台"],
+          "parent_id": "sp-037"
+        },
+        {
+          "id": "cv-037-2",
+          "cultivar_name": "盾叶天竺葵",
+          "common_names": ["常春藤天竺葵"],
+          "distinctive_features": ["叶片如常春藤", "适合悬挂", "垂吊品种"],
+          "parent_id": "sp-037"
+        },
+        {
+          "id": "cv-037-3",
+          "cultivar_name": "香叶天竺葵",
+          "common_names": ["驱蚊草"],
+          "distinctive_features": ["叶片有特殊香气", "可驱蚊", "有药用价值"],
+          "parent_id": "sp-037"
+        },
+        {
+          "id": "cv-037-4",
+          "cultivar_name": "马蹄纹天竺葵",
+          "common_names": ["斑叶天竺葵"],
+          "distinctive_features": ["叶片有马蹄形斑纹", "花叶俱美", "观赏价值高"],
+          "parent_id": "sp-037"
+        }
+      ]
+    },
+    {
+      "id": "sp-038",
+      "scientific_name": "Zinnia elegans",
+      "common_names": ["百日草", "百日菊", "步步高"],
+      "family": "菊科",
+      "category": "flowering",
+      "summary": "百日草花期长达百日，是夏秋季重要的草本花卉。",
+      "description": "百日草原产于墨西哥，因其花期可长达百日而得名。百日草花色丰富，有红、粉、黄、橙、白等色，花型有单瓣和重瓣之分。百日草寓意'步步高升'，是常见的切花和庭院花卉。",
+      "origin": "墨西哥",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "low",
+      "temperature_min": 15,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-100厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-038-1",
+          "cultivar_name": "单瓣百日草",
+          "common_names": ["单瓣百日菊"],
+          "distinctive_features": ["花瓣单层", "花心明显", "结实率高"],
+          "parent_id": "sp-038"
+        },
+        {
+          "id": "cv-038-2",
+          "cultivar_name": "重瓣百日草",
+          "common_names": ["大花百日菊"],
+          "distinctive_features": ["花瓣层层叠叠", "花型饱满", "最受欢迎"],
+          "parent_id": "sp-038"
+        },
+        {
+          "id": "cv-038-3",
+          "cultivar_name": "矮生百日草",
+          "common_names": ["盆栽百日草"],
+          "distinctive_features": ["株型矮小紧凑", "适合盆栽", "阳台适用"],
+          "parent_id": "sp-038"
+        },
+        {
+          "id": "cv-038-4",
+          "cultivar_name": "细叶百日草",
+          "common_names": ["小百日草"],
+          "distinctive_features": ["叶片细裂", "花型小巧", "可做配花"],
+          "parent_id": "sp-038"
+        }
+      ]
+    },
+    {
+      "id": "sp-039",
+      "scientific_name": "Sedum morganianum",
+      "common_names": ["玉缀", "翡翠景天", "串珠草"],
+      "family": "景天科",
+      "category": "succulent",
+      "summary": "玉缀叶片如玉石串连，是最漂亮的垂吊多肉之一。",
+      "description": "玉缀原产于墨西哥，是一种垂吊型多肉植物。玉缀的茎叶细长，叶片小而多汁，螺旋状密集排列，垂吊时如绿色的瀑布。玉缀生命力顽强，是理想的悬挂型绿植。",
+      "origin": "墨西哥",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "藤蔓可垂吊30-60厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-039-1",
+          "cultivar_name": "普通玉缀",
+          "common_names": ["玉缀"],
+          "distinctive_features": ["叶片绿色", "最常见品种", "极易养护"],
+          "parent_id": "sp-039"
+        },
+        {
+          "id": "cv-039-2",
+          "cultivar_name": "玉坠",
+          "common_names": ["玉珠帘"],
+          "distinctive_features": ["叶片更圆润如珠子", "垂吊效果好", "更受喜爱"],
+          "parent_id": "sp-039"
+        },
+        {
+          "id": "cv-039-3",
+          "cultivar_name": "彩虹玉缀",
+          "common_names": ["彩叶玉缀"],
+          "distinctive_features": ["叶片有粉红色边缘", "光照足时更艳", "锦化品种"],
+          "parent_id": "sp-039"
+        }
+      ]
+    },
+    {
+      "id": "sp-040",
+      "scientific_name": "Portulacaria afra",
+      "common_names": ["雅乐之舞", "金枝玉叶", "树马齿苋"],
+      "family": "马齿苋科",
+      "category": "succulent",
+      "summary": "雅乐之舞色彩斑斓，是可养成老桩的肉质灌木。",
+      "description": "雅乐之舞原产于南非，是一种肉质灌木。雅乐之舞叶片小而圆，对生，带有粉红、白色边缘，与翠绿叶片形成对比。雅乐之舞茎干粗壮可木质化，是制作小型盆景的理想材料。",
+      "origin": "南非",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-100厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-040-1",
+          "cultivar_name": "普通雅乐之舞",
+          "common_names": ["金枝玉叶"],
+          "distinctive_features": ["叶片绿色为主", "可养成老桩", "经典品种"],
+          "parent_id": "sp-040"
+        },
+        {
+          "id": "cv-040-2",
+          "cultivar_name": "粉雅乐之舞",
+          "common_names": ["雅乐之舞"],
+          "distinctive_features": ["嫩叶粉红色", "白色边缘", "最受欢迎名称"],
+          "parent_id": "sp-040"
+        },
+        {
+          "id": "cv-040-3",
+          "cultivar_name": "小雅乐",
+          "common_names": ["迷你雅乐之舞"],
+          "distinctive_features": ["株型矮小", "叶片更小更密", "适合微型盆栽"],
+          "parent_id": "sp-040"
+        }
+      ]
+    },
+    {
+      "id": "sp-041",
+      "scientific_name": "Begonia rex",
+      "common_names": ["秋海棠", "紫叶秋海棠", "毛叶秋海棠"],
+      "family": "秋海棠科",
+      "category": "foliage",
+      "summary": "秋海棠叶片色彩斑斓，是观叶海棠的代表品种。",
+      "description": "秋海棠原产于印度阿萨姆地区，是秋海棠科中著名的观叶品种。秋海棠叶片呈不对称心形，表面有银白、紫红、绿色等斑纹，色彩绚丽。秋海棠既是观叶植物也可观花。",
+      "origin": "印度阿萨姆地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 25,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高20-40厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-041-1",
+          "cultivar_name": "普通秋海棠",
+          "common_names": ["紫叶秋海棠"],
+          "distinctive_features": ["叶片紫色为主", "最常见品种", "观叶为主"],
+          "parent_id": "sp-041"
+        },
+        {
+          "id": "cv-041-2",
+          "cultivar_name": "银叶秋海棠",
+          "common_names": ["银公主"],
+          "distinctive_features": ["叶片银色斑纹多", "色彩华丽", "最受喜爱"],
+          "parent_id": "sp-041"
+        },
+        {
+          "id": "cv-041-3",
+          "cultivar_name": "黑叶秋海棠",
+          "common_names": ["黑夜秋海棠"],
+          "distinctive_features": ["叶片深紫近黑", "神秘高贵", "独特品种"],
+          "parent_id": "sp-041"
+        },
+        {
+          "id": "cv-041-4",
+          "cultivar_name": "彩叶秋海棠",
+          "common_names": ["花叶秋海棠"],
+          "distinctive_features": ["多色斑纹交织", "变化丰富", "变异品种多"],
+          "parent_id": "sp-041"
+        }
+      ]
+    },
+    {
+      "id": "sp-042",
+      "scientific_name": "Clivia miniata",
+      "common_names": ["君子兰", "大花君子兰", "剑叶石蒜"],
+      "family": "石蒜科",
+      "category": "flowering",
+      "summary": "君子兰叶如剑花如火，是著名的温室花卉。",
+      "description": "君子兰原产于南非好望角地区，在中国经过多年培育已成为年宵花卉。君子兰叶片宽厚如剑，排列整齐如扇，花朵橙红色筒状，春节前后开放，寓意'君子之风'。",
+      "origin": "南非好望角地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 25,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-50厘米",
+      "growth_rate": "slow",
+      "blooming_season": "冬春季（春节前后）",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-042-1",
+          "cultivar_name": "橙红君子兰",
+          "common_names": ["大花君子兰"],
+          "distinctive_features": ["花色橙红", "最常见品种", "经典年宵花"],
+          "parent_id": "sp-042"
+        },
+        {
+          "id": "cv-042-2",
+          "cultivar_name": "黄色君子兰",
+          "common_names": ["黄君子兰"],
+          "distinctive_features": ["花色淡黄或橙黄", "较为稀有", "价格较高"],
+          "parent_id": "sp-042"
+        },
+        {
+          "id": "cv-042-3",
+          "cultivar_name": "白斑君子兰",
+          "common_names": ["缟叶君子兰"],
+          "distinctive_features": ["叶片有白色或黄色条纹", "花叶俱美", "变异品种"],
+          "parent_id": "sp-042"
+        },
+        {
+          "id": "cv-042-4",
+          "cultivar_name": "窄叶君子兰",
+          "common_names": ["细叶君子兰"],
+          "distinctive_features": ["叶片较窄细长", "形态飘逸", "与普通品种区别"],
+          "parent_id": "sp-042"
+        }
+      ]
+    },
+    {
+      "id": "sp-043",
+      "scientific_name": "Primula obconica",
+      "common_names": ["四季报春", "欧报春", "小报春"],
+      "family": "报春花科",
+      "category": "flowering",
+      "summary": "欧报春花色丰富，是早春重要的温室花卉。",
+      "description": "欧报春原产于中国西南地区和喜马拉雅地区，因其花期早且可多季开放而得名'四季报春'。欧报春叶片基生成簇，花葶从叶丛中抽出，花色丰富多彩，是重要的冬春季室内花卉。",
+      "origin": "中国西南、喜马拉雅地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 10,
+      "temperature_max": 20,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高15-30厘米",
+      "growth_rate": "medium",
+      "blooming_season": "冬春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-043-1",
+          "cultivar_name": "大花欧报春",
+          "common_names": ["大花报春"],
+          "distinctive_features": ["花大色艳", "最常见品种", "年宵花主力"],
+          "parent_id": "sp-043"
+        },
+        {
+          "id": "cv-043-2",
+          "cultivar_name": "红眼报春",
+          "common_names": ["红心报春"],
+          "distinctive_features": ["花心有红色斑块", "对比明显", "经典品种"],
+          "parent_id": "sp-043"
+        },
+        {
+          "id": "cv-043-3",
+          "cultivar_name": "粉花报春",
+          "common_names": ["粉色欧报春"],
+          "distinctive_features": ["花色粉红", "清新淡雅", "受女性喜爱"],
+          "parent_id": "sp-043"
+        },
+        {
+          "id": "cv-043-4",
+          "cultivar_name": "混色报春",
+          "common_names": ["彩虹报春"],
+          "distinctive_features": ["同一植株多色花", "色彩丰富", "组盆效果佳"],
+          "parent_id": "sp-043"
+        }
+      ]
+    },
+    {
+      "id": "sp-044",
+      "scientific_name": "Tagetes erecta",
+      "common_names": ["万寿菊", "臭芙蓉", "蜂窝菊"],
+      "family": "菊科",
+      "category": "flowering",
+      "summary": "万寿菊花大色艳，是夏秋季重要的观赏花卉。",
+      "description": "万寿菊原产于墨西哥和危地马拉等地，因其花期长且带有特殊气味而得名'臭芙蓉'。万寿菊花朵大而圆，有黄、橙、白等色，常用于花坛布置和切花。万寿菊也是重要的驱虫植物。",
+      "origin": "墨西哥、危地马拉",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-100厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-044-1",
+          "cultivar_name": "普通万寿菊",
+          "common_names": ["万寿菊"],
+          "distinctive_features": ["花色橙黄", "最常见品种", "适应性强"],
+          "parent_id": "sp-044"
+        },
+        {
+          "id": "cv-044-2",
+          "cultivar_name": "黄色万寿菊",
+          "common_names": ["金黄万寿菊"],
+          "distinctive_features": ["花色金黄", "颜色最鲜艳", "最受欢迎"],
+          "parent_id": "sp-044"
+        },
+        {
+          "id": "cv-044-3",
+          "cultivar_name": "白万寿菊",
+          "common_names": ["白花万寿菊"],
+          "distinctive_features": ["花色近白或淡黄", "较为少见", "清雅脱俗"],
+          "parent_id": "sp-044"
+        },
+        {
+          "id": "cv-044-4",
+          "cultivar_name": "矮生万寿菊",
+          "common_names": ["盆栽万寿菊"],
+          "distinctive_features": ["株型矮小紧凑", "适合盆栽和花坛边缘", "最常见于城市绿化"],
+          "parent_id": "sp-044"
+        }
+      ]
+    },
+    {
+      "id": "sp-045",
+      "scientific_name": "Chrysanthemum morifolium",
+      "common_names": ["菊花", "大丽花", "秋菊"],
+      "family": "菊科",
+      "category": "flowering",
+      "summary": "菊花是中国十大名花之一，品种繁多花色丰富。",
+      "description": "菊花原产于中国，是中国的传统名花和花中四君子之一。菊花品种繁多，花型多样，有平瓣、卷瓣、匙瓣等类型，花色有红、黄、白、紫、绿等。菊花寓意高洁，是重阳节和秋季的重要观赏花卉。",
+      "origin": "中国",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高30-100厘米",
+      "growth_rate": "medium",
+      "blooming_season": "秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-045-1",
+          "cultivar_name": "独本菊",
+          "common_names": ["标本菊"],
+          "distinctive_features": ["一株一花", "花大色艳", "观赏价值最高"],
+          "parent_id": "sp-045"
+        },
+        {
+          "id": "cv-045-2",
+          "cultivar_name": "立菊",
+          "common_names": ["多头菊"],
+          "distinctive_features": ["一株多花", "花数众多", "适合庭院"],
+          "parent_id": "sp-045"
+        },
+        {
+          "id": "cv-045-3",
+          "cultivar_name": "地被菊",
+          "common_names": ["小菊"],
+          "distinctive_features": ["株型矮小密集", "适合地被种植", "城市绿化常用"],
+          "parent_id": "sp-045"
+        },
+        {
+          "id": "cv-045-4",
+          "cultivar_name": "悬崖菊",
+          "common_names": ["垂崖菊"],
+          "distinctive_features": ["茎长下垂如瀑布", "适合悬挂", "造型独特"],
+          "parent_id": "sp-045"
+        },
+        {
+          "id": "cv-045-5",
+          "cultivar_name": "案头菊",
+          "common_names": ["盆栽菊"],
+          "distinctive_features": ["株型矮小", "适合桌面摆放", "新兴品种"],
+          "parent_id": "sp-045"
+        }
+      ]
+    },
+    {
+      "id": "sp-046",
+      "scientific_name": "Narcissus pseudonarcissus",
+      "common_names": ["水仙", "中国水仙", "金盏银台"],
+      "family": "石蒜科",
+      "category": "flowering",
+      "summary": "水仙清香淡雅，是中国十大名花之一的年宵花卉。",
+      "description": "水仙原产地为地中海沿岸和中国沿海地区，在中国已有千年以上的栽培历史。水仙叶片狭长如剑，花朵洁白素雅，副花冠黄色如金盏，香气清幽。水仙是中国的传统年宵花卉，寓意'团圆'和'思念'。",
+      "origin": "地中海沿岸、中国",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "high",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 20,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-50厘米",
+      "growth_rate": "fast",
+      "blooming_season": "冬季至春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-046-1",
+          "cultivar_name": "普通水仙",
+          "common_names": ["中国水仙", "金盏银台"],
+          "distinctive_features": ["副花冠金黄色", "最经典品种", "年宵花主力"],
+          "parent_id": "sp-046"
+        },
+        {
+          "id": "cv-046-2",
+          "cultivar_name": "洋水仙",
+          "common_names": ["欧洲水仙"],
+          "distinctive_features": ["花型较大", "色彩更丰富", "副花冠明显"],
+          "parent_id": "sp-046"
+        },
+        {
+          "id": "cv-046-3",
+          "cultivar_name": "重瓣水仙",
+          "common_names": ["复瓣水仙"],
+          "distinctive_features": ["花瓣层层叠叠", "花型饱满", "较少见"],
+          "parent_id": "sp-046"
+        },
+        {
+          "id": "cv-046-4",
+          "cultivar_name": "小型水仙",
+          "common_names": ["矮小水仙"],
+          "distinctive_features": ["株型矮小", "适合小盆栽", "近年来流行"],
+          "parent_id": "sp-046"
+        }
+      ]
+    },
+    {
+      "id": "sp-047",
+      "scientific_name": "Camellia japonica",
+      "common_names": ["山茶花", "茶花", "曼陀罗"],
+      "family": "山茶科",
+      "category": "flowering",
+      "summary": "山茶花雍容华贵，是中国的传统名花。",
+      "description": "山茶花原产于中国和日本，是中国的传统名花。山茶花叶片浓绿有光泽，花朵大而饱满，有红、粉、白、紫等色及复色，花型丰富。山茶花花期较长，从11月到次年4月，是重要的冬季观赏花卉。",
+      "origin": "中国、日本",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 5,
+      "temperature_max": 25,
+      "difficulty": 3,
+      "toxicity": "无毒",
+      "mature_size": "株高1-5米",
+      "growth_rate": "slow",
+      "blooming_season": "冬季至春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-047-1",
+          "cultivar_name": "红色山茶",
+          "common_names": ["红茶花"],
+          "distinctive_features": ["花色大红", "最经典品种", "品种最多"],
+          "parent_id": "sp-047"
+        },
+        {
+          "id": "cv-047-2",
+          "cultivar_name": "粉色山茶",
+          "common_names": ["粉茶花"],
+          "distinctive_features": ["花色粉红", "清雅柔和", "受女性喜爱"],
+          "parent_id": "sp-047"
+        },
+        {
+          "id": "cv-047-3",
+          "cultivar_name": "白色山茶",
+          "common_names": ["白茶花"],
+          "distinctive_features": ["花色纯白", "洁白无瑕", "高洁典雅"],
+          "parent_id": "sp-047"
+        },
+        {
+          "id": "cv-047-4",
+          "cultivar_name": "复色山茶",
+          "common_names": ["红白茶花"],
+          "distinctive_features": ["红白相间或带条纹", "变化丰富", "独特品种"],
+          "parent_id": "sp-047"
+        },
+        {
+          "id": "cv-047-5",
+          "cultivar_name": "黑魔法",
+          "common_names": ["黑色山茶"],
+          "distinctive_features": ["花色深红近黑", "神秘高贵", "稀奇品种"],
+          "parent_id": "sp-047"
+        }
+      ]
+    },
+    {
+      "id": "sp-048",
+      "scientific_name": "Osmanthus fragrans",
+      "common_names": ["桂花", "木犀", "岩桂"],
+      "family": "木犀科",
+      "category": "tree",
+      "summary": "桂花香气浓郁，是中国的传统名花和香料植物。",
+      "description": "桂花原产于中国西南部，是中国的传统名花。桂花叶片常绿对生，花朵虽小但香气浓郁，可飘香数里。桂花根据花色和叶形可分为金桂、银桂、丹桂和四季桂等，是重要的芳香植物和观赏树木。",
+      "origin": "中国西南部",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -5,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高3-5米",
+      "growth_rate": "slow",
+      "blooming_season": "秋季（四季桂可多季）",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-048-1",
+          "cultivar_name": "金桂",
+          "common_names": ["金木犀"],
+          "distinctive_features": ["花色金黄", "香气最浓", "最经典品种"],
+          "parent_id": "sp-048"
+        },
+        {
+          "id": "cv-048-2",
+          "cultivar_name": "银桂",
+          "common_names": ["银木犀"],
+          "distinctive_features": ["花色银白", "香气清雅", "花量丰富"],
+          "parent_id": "sp-048"
+        },
+        {
+          "id": "cv-048-3",
+          "cultivar_name": "丹桂",
+          "common_names": ["红桂"],
+          "distinctive_features": ["花色橙红", "色彩艳丽", "较为稀有"],
+          "parent_id": "sp-048"
+        },
+        {
+          "id": "cv-048-4",
+          "cultivar_name": "四季桂",
+          "common_names": ["月月桂"],
+          "distinctive_features": ["四季可开花", "花量较少", "适合盆栽"],
+          "parent_id": "sp-048"
+        }
+      ]
+    },
+    {
+      "id": "sp-049",
+      "scientific_name": "Bougainvillea spectabilis",
+      "common_names": ["三角梅", "叶子花", "九重葛"],
+      "family": "紫茉莉科",
+      "category": "flowering",
+      "summary": "三角梅花色鲜艳，是南方常见的藤本花卉。",
+      "description": "三角梅原产于南美洲巴西等地，因其三片花瓣状的苞片包裹着花朵而得名'三角梅'。三角梅苞片颜色丰富，有红、粉、紫、橙、黄、白等色，且花期长、适应性强，是南方常见的垂直绿化植物。",
+      "origin": "南美洲巴西",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "藤蔓可长达数米至十余米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季（南方可全年）",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-049-1",
+          "cultivar_name": "红色三角梅",
+          "common_names": ["红叶子花"],
+          "distinctive_features": ["苞片大红色", "最常见品种", "南方最常见"],
+          "parent_id": "sp-049"
+        },
+        {
+          "id": "cv-049-2",
+          "cultivar_name": "粉色三角梅",
+          "common_names": ["粉叶子花"],
+          "distinctive_features": ["苞片粉红色", "清雅柔和", "受喜爱品种"],
+          "parent_id": "sp-049"
+        },
+        {
+          "id": "cv-049-3",
+          "cultivar_name": "紫色三角梅",
+          "common_names": ["紫叶子花"],
+          "distinctive_features": ["苞片紫色", "高贵典雅", "南方园林常见"],
+          "parent_id": "sp-049"
+        },
+        {
+          "id": "cv-049-4",
+          "cultivar_name": "橙红三角梅",
+          "common_names": ["橙红叶子花"],
+          "distinctive_features": ["苞片橙红色", "色彩艳丽", "如火焰般热情"],
+          "parent_id": "sp-049"
+        },
+        {
+          "id": "cv-049-5",
+          "cultivar_name": "白色三角梅",
+          "common_names": ["白叶子花"],
+          "distinctive_features": ["苞片近白色", "清新淡雅", "较为稀有"],
+          "parent_id": "sp-049"
+        }
+      ]
+    },
+    {
+      "id": "sp-050",
+      "scientific_name": "Forsythia suspensa",
+      "common_names": ["连翘", "黄绶带", "寿丹"],
+      "family": "木犀科",
+      "category": "flowering",
+      "summary": "连翘是早春开放的灌木，金黄的花朵如金色瀑布。",
+      "description": "连翘原产于中国北部和朝鲜半岛，是北方地区早春重要的开花灌木。连翘枝条开展下垂，早春先叶开花，满枝金黄，非常醒目。连翘与迎春花常被混淆，但连翘枝条中空、叶片较大。",
+      "origin": "中国北部、朝鲜半岛",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高2-3米",
+      "growth_rate": "fast",
+      "blooming_season": "早春",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-050-1",
+          "cultivar_name": "普通连翘",
+          "common_names": ["连翘"],
+          "distinctive_features": ["枝条下垂", "花色金黄", "最常见品种"],
+          "parent_id": "sp-050"
+        },
+        {
+          "id": "cv-050-2",
+          "cultivar_name": "金叶连翘",
+          "common_names": ["彩叶连翘"],
+          "distinctive_features": ["叶片金黄色", "花叶俱美", "近年来流行"],
+          "parent_id": "sp-050"
+        },
+        {
+          "id": "cv-050-3",
+          "cultivar_name": "紫叶连翘",
+          "common_names": ["红叶连翘"],
+          "distinctive_features": ["幼枝紫红色", "叶片带紫色", "独特品种"],
+          "parent_id": "sp-050"
+        }
+      ]
+    },
+    {
+      "id": "sp-051",
+      "scientific_name": "Hibiscus rosa-sinensis",
+      "common_names": ["朱槿", "扶桑", "大红花"],
+      "family": "锦葵科",
+      "category": "flowering",
+      "summary": "朱槿花大色艳，是热带地区重要的观赏花卉。",
+      "description": "朱槿原产于中国南部和热带亚洲，是著名的热带花卉。朱槿花大如碗，直径可达10厘米以上，有红、粉、橙、黄、白等色及复色。朱槿花期长，在温暖地区可全年开花，是南方常见的庭院和街道绿化植物。",
+      "origin": "中国南部、热带亚洲",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高1-3米",
+      "growth_rate": "fast",
+      "blooming_season": "全年可开花",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-051-1",
+          "cultivar_name": "红色朱槿",
+          "common_names": ["大红花"],
+          "distinctive_features": ["花色大红色", "最经典品种", "南方最常见"],
+          "parent_id": "sp-051"
+        },
+        {
+          "id": "cv-051-2",
+          "cultivar_name": "粉色朱槿",
+          "common_names": ["粉扶桑"],
+          "distinctive_features": ["花色粉红", "清雅柔和", "受喜爱品种"],
+          "parent_id": "sp-051"
+        },
+        {
+          "id": "cv-051-3",
+          "cultivar_name": "黄色朱槿",
+          "common_names": ["黄扶桑"],
+          "distinctive_features": ["花色金黄", "鲜艳夺目", "较为少见"],
+          "parent_id": "sp-051"
+        },
+        {
+          "id": "cv-051-4",
+          "cultivar_name": "重瓣朱槿",
+          "common_names": ["重瓣扶桑"],
+          "distinctive_features": ["花瓣层层叠叠", "花型饱满", "观赏价值高"],
+          "parent_id": "sp-051"
+        }
+      ]
+    },
+    {
+      "id": "sp-052",
+      "scientific_name": "Jasminum nudiflorum",
+      "common_names": ["迎春花", "金腰带", "黄梅"],
+      "family": "木犀科",
+      "category": "flowering",
+      "summary": "迎春花是春天最早开花的灌木之一，金黄的花朵如金色腰带。",
+      "description": "迎春花原产于中国北部，是北方地区春天最早开花的灌木之一。迎春花枝条细长拱垂，早春在叶前开放，满枝金黄，非常醒目。迎春花与连翘常被混淆，但迎春花枝条实心、叶片较小。",
+      "origin": "中国北部",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高1-3米",
+      "growth_rate": "fast",
+      "blooming_season": "早春",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-052-1",
+          "cultivar_name": "普通迎春花",
+          "common_names": ["迎春花"],
+          "distinctive_features": ["枝条拱垂", "花色金黄", "最常见品种"],
+          "parent_id": "sp-052"
+        },
+        {
+          "id": "cv-052-2",
+          "cultivar_name": "红萼迎春",
+          "common_names": ["红萼迎春"],
+          "distinctive_features": ["花萼带红色", "较为独特", "品种较少"],
+          "parent_id": "sp-052"
+        }
+      ]
+    },
+    {
+      "id": "sp-053",
+      "scientific_name": "Lonicera japonica",
+      "common_names": ["金银花", "忍冬", "鸳鸯藤"],
+      "family": "忍冬科",
+      "category": "flowering",
+      "summary": "金银花芳香四溢，是著名的药用和观赏藤本植物。",
+      "description": "金银花原产于中国、日本和朝鲜，是著名的药用和观赏植物。金银花藤本攀援，叶片对生，初开时白色后转黄色，故名'金银花'。金银花香气浓郁，是重要的庭院垂直绿化植物和中药材。",
+      "origin": "中国、日本、朝鲜",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -20,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "藤长可达5-10米",
+      "growth_rate": "fast",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-053-1",
+          "cultivar_name": "普通金银花",
+          "common_names": ["忍冬"],
+          "distinctive_features": ["初白后黄", "香气浓郁", "最常见品种"],
+          "parent_id": "sp-053"
+        },
+        {
+          "id": "cv-053-2",
+          "cultivar_name": "红金银花",
+          "common_names": ["红花忍冬"],
+          "distinctive_features": ["花色粉红", "较为独特", "观赏价值高"],
+          "parent_id": "sp-053"
+        },
+        {
+          "id": "cv-053-3",
+          "cultivar_name": "金脉金银花",
+          "common_names": ["金叶忍冬"],
+          "distinctive_features": ["叶片有金色叶脉", "花叶俱美", "变异品种"],
+          "parent_id": "sp-053"
+        }
+      ]
+    },
+    {
+      "id": "sp-054",
+      "scientific_name": "Gardenia jasminoides",
+      "common_names": ["栀子花", "栀子", "玉荷花"],
+      "family": "茜草科",
+      "category": "flowering",
+      "summary": "栀子花香浓郁，是著名的夏季香花植物。",
+      "description": "栀子花原产于中国南部和日本，是著名的夏季香花植物。栀子花叶片浓绿有光泽，花朵洁白芬芳，香气袭人。栀子花是江南一带常见的庭院花卉，其果实可入药，花可提取香料。",
+      "origin": "中国南部、日本",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高1-2米",
+      "growth_rate": "medium",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-054-1",
+          "cultivar_name": "普通栀子",
+          "common_names": ["大叶栀子"],
+          "distinctive_features": ["叶片较大", "花香浓郁", "最常见品种"],
+          "parent_id": "sp-054"
+        },
+        {
+          "id": "cv-054-2",
+          "cultivar_name": "小叶栀子",
+          "common_names": ["雀舌花"],
+          "distinctive_features": ["叶片较小", "株型紧凑", "花量丰富"],
+          "parent_id": "sp-054"
+        },
+        {
+          "id": "cv-054-3",
+          "cultivar_name": "重瓣栀子",
+          "common_names": ["牡丹栀子"],
+          "distinctive_features": ["花瓣层层叠叠", "花型如牡丹", "较为稀有"],
+          "parent_id": "sp-054"
+        },
+        {
+          "id": "cv-054-4",
+          "cultivar_name": "斑叶栀子",
+          "common_names": ["花叶栀子"],
+          "distinctive_features": ["叶片有斑纹", "花叶俱美", "变异品种"],
+          "parent_id": "sp-054"
+        }
+      ]
+    },
+    {
+      "id": "sp-055",
+      "scientific_name": "Paederia scandens",
+      "common_names": ["鸡矢藤", "鸡尿藤", "土参"],
+      "family": "茜草科",
+      "category": "herb",
+      "summary": "鸡矢藤是常见的野生藤本植物，全株有特殊气味。",
+      "description": "鸡矢藤广泛分布于中国各地和东亚地区，是一种野生藤本植物。鸡矢藤叶片对生，全株揉碎后有特殊气味。其花小而密集，呈粉紫色。鸡矢藤在民间被用作食材和草药。",
+      "origin": "中国、东亚",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "藤长可达3-5米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-055-1",
+          "cultivar_name": "普通鸡矢藤",
+          "common_names": ["鸡矢藤"],
+          "distinctive_features": ["叶片心形", "全株有气味", "野生品种"],
+          "parent_id": "sp-055"
+        },
+        {
+          "id": "cv-055-2",
+          "cultivar_name": "白斑鸡矢藤",
+          "common_names": ["花叶鸡矢藤"],
+          "distinctive_features": ["叶片有白斑", "观赏性较高", "变异品种"],
+          "parent_id": "sp-055"
+        }
+      ]
+    },
+    {
+      "id": "sp-056",
+      "scientific_name": "Paeonia lactiflora",
+      "common_names": ["芍药", "将离", "花中相"],
+      "family": "芍药科",
+      "category": "flowering",
+      "summary": "芍药花大色艳，是中国十大名花之一。",
+      "description": "芍药原产于中国东北、华北和西伯利亚地区，是中国的传统名花。芍药叶片羽状复叶，花朵大而美，有红、粉、白、紫等色。芍药与牡丹花形相似，但芍药是草本而牡丹是木本。",
+      "origin": "中国东北、华北、西伯利亚",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -20,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高60-100厘米",
+      "growth_rate": "slow",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-056-1",
+          "cultivar_name": "红色芍药",
+          "common_names": ["红芍药"],
+          "distinctive_features": ["花色大红", "最经典品种", "传统名品"],
+          "parent_id": "sp-056"
+        },
+        {
+          "id": "cv-056-2",
+          "cultivar_name": "粉色芍药",
+          "common_names": ["粉芍药"],
+          "distinctive_features": ["花色粉红", "柔美优雅", "受喜爱品种"],
+          "parent_id": "sp-056"
+        },
+        {
+          "id": "cv-056-3",
+          "cultivar_name": "白色芍药",
+          "common_names": ["白芍药"],
+          "distinctive_features": ["花色纯白", "高洁淡雅", "花药黄色"],
+          "parent_id": "sp-056"
+        },
+        {
+          "id": "cv-056-4",
+          "cultivar_name": "紫色芍药",
+          "common_names": ["紫芍药"],
+          "distinctive_features": ["花色紫红", "神秘高贵", "较为名贵"],
+          "parent_id": "sp-056"
+        }
+      ]
+    },
+    {
+      "id": "sp-057",
+      "scientific_name": "Canna indica",
+      "common_names": ["美人蕉", "昙华", "莲蕉"],
+      "family": "美人蕉科",
+      "category": "flowering",
+      "summary": "美人蕉花大色艳，是夏季重要的观赏花卉。",
+      "description": "美人蕉原产于南美洲和印度群岛，是夏季重要的观赏花卉。美人蕉叶片宽大如芭蕉，花朵大而鲜艳，有红、粉、黄、橙等色。美人蕉生命力强，适应性好，是常见的庭院和公园绿化植物。",
+      "origin": "南美洲、印度群岛",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高80-150厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-057-1",
+          "cultivar_name": "红色美人蕉",
+          "common_names": ["红花美人蕉"],
+          "distinctive_features": ["花色大红色", "最常见品种", "夏季代表"],
+          "parent_id": "sp-057"
+        },
+        {
+          "id": "cv-057-2",
+          "cultivar_name": "黄色美人蕉",
+          "common_names": ["黄花美人蕉"],
+          "distinctive_features": ["花色金黄", "明亮鲜艳", "独特品种"],
+          "parent_id": "sp-057"
+        },
+        {
+          "id": "cv-057-3",
+          "cultivar_name": "紫色美人蕉",
+          "common_names": ["紫叶美人蕉"],
+          "distinctive_features": ["茎叶带紫色", "花色橙红", "花叶俱美"],
+          "parent_id": "sp-057"
+        }
+      ]
+    },
+    {
+      "id": "sp-058",
+      "scientific_name": "Lilium brownii",
+      "common_names": ["百合", "野百合", "山丹丹"],
+      "family": "百合科",
+      "category": "flowering",
+      "summary": "百合花芳香馥郁，是著名的切花和观赏植物。",
+      "description": "百合广泛分布于北半球温带地区，是著名的切花和观赏植物。百合鳞茎可食，花朵大而芬芳，有白、粉、黄、橙等色。百合寓意百年好合，是常见的婚礼用花和庭院花卉。",
+      "origin": "北半球温带地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高60-120厘米",
+      "growth_rate": "medium",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-058-1",
+          "cultivar_name": "香水百合",
+          "common_names": ["东方百合"],
+          "distinctive_features": ["香气最浓", "花大色艳", "最受欢迎"],
+          "parent_id": "sp-058"
+        },
+        {
+          "id": "cv-058-2",
+          "cultivar_name": "亚洲百合",
+          "common_names": ["亚洲杂交百合"],
+          "distinctive_features": ["花色丰富", "无香气", "适应性强"],
+          "parent_id": "sp-058"
+        },
+        {
+          "id": "cv-058-3",
+          "cultivar_name": "卷丹百合",
+          "common_names": ["虎皮百合"],
+          "distinctive_features": ["花瓣反卷如火焰", "有斑点", "较为独特"],
+          "parent_id": "sp-058"
+        },
+        {
+          "id": "cv-058-4",
+          "cultivar_name": "鹿子百合",
+          "common_names": ["艳百合"],
+          "distinctive_features": ["花瓣向后反卷", "有红色斑点", "姿态优美"],
+          "parent_id": "sp-058"
+        }
+      ]
+    },
+    {
+      "id": "sp-059",
+      "scientific_name": "Tulipa gesneriana",
+      "common_names": ["郁金香", "洋荷花", "草麝香"],
+      "family": "百合科",
+      "category": "flowering",
+      "summary": "郁金香是世界著名的球根花卉，荷兰国花。",
+      "description": "郁金香原产于中亚和中国新疆，是世界著名的球根花卉，也是荷兰的国花。郁金香花茎挺拔，花朵如钟，有红、粉、黄、紫、白等色及复色。郁金香是重要的切花和庭院花卉。",
+      "origin": "中亚、中国新疆",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "low",
+      "temperature_min": 0,
+      "temperature_max": 25,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "fast",
+      "blooming_season": "春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-059-1",
+          "cultivar_name": "红色郁金香",
+          "common_names": ["红郁金香"],
+          "distinctive_features": ["花色大红色", "最经典品种", "热销品种"],
+          "parent_id": "sp-059"
+        },
+        {
+          "id": "cv-059-2",
+          "cultivar_name": "黄色郁金香",
+          "common_names": ["黄郁金香"],
+          "distinctive_features": ["花色金黄", "明亮如阳光", "最名贵色系"],
+          "parent_id": "sp-059"
+        },
+        {
+          "id": "cv-059-3",
+          "cultivar_name": "紫色郁金香",
+          "common_names": ["紫郁金香"],
+          "distinctive_features": ["花色深紫", "神秘高贵", "稀有品种"],
+          "parent_id": "sp-059"
+        },
+        {
+          "id": "cv-059-4",
+          "cultivar_name": "复色郁金香",
+          "common_names": ["杂色郁金香"],
+          "distinctive_features": ["红黄相间或带条纹", "变化丰富", "变异品种"],
+          "parent_id": "sp-059"
+        },
+        {
+          "id": "cv-059-5",
+          "cultivar_name": "重瓣郁金香",
+          "common_names": ["牡丹郁金香"],
+          "distinctive_features": ["花瓣层层叠叠", "花型如牡丹", "最受追捧"],
+          "parent_id": "sp-059"
+        }
+      ]
+    },
+    {
+      "id": "sp-060",
+      "scientific_name": "Dahlia pinnata",
+      "common_names": ["大丽花", "大理花", "天竺牡丹"],
+      "family": "菊科",
+      "category": "flowering",
+      "summary": "大丽花是世界著名的球根花卉，品种繁多。",
+      "description": "大丽花原产于墨西哥和危地马拉等地，是世界著名的球根花卉。大丽花品种繁多，花型多样，有单瓣和重瓣之分，花色极为丰富。大丽花是墨西哥的国花，也是重要的切花和庭院花卉。",
+      "origin": "墨西哥、危地马拉",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高40-150厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-060-1",
+          "cultivar_name": "单瓣大丽花",
+          "common_names": ["单瓣大理花"],
+          "distinctive_features": ["花瓣单层", "花心明显", "简洁优雅"],
+          "parent_id": "sp-060"
+        },
+        {
+          "id": "cv-060-2",
+          "cultivar_name": "球形大丽花",
+          "common_names": ["绣球大理花"],
+          "distinctive_features": ["花型圆球形", "花瓣密集", "最常见品种"],
+          "parent_id": "sp-060"
+        },
+        {
+          "id": "cv-060-3",
+          "cultivar_name": "睡莲形大丽花",
+          "common_names": ["睡莲大理花"],
+          "distinctive_features": ["花瓣平展如睡莲", "花型大", "观赏价值高"],
+          "parent_id": "sp-060"
+        },
+        {
+          "id": "cv-060-4",
+          "cultivar_name": "仙人掌形大丽花",
+          "common_names": ["卷瓣大理花"],
+          "distinctive_features": ["花瓣细长卷曲", "形态独特", "较为稀奇"],
+          "parent_id": "sp-060"
+        }
+      ]
+    },
+    {
+      "id": "sp-061",
+      "scientific_name": "Helleborus orientalis",
+      "common_names": ["铁筷子", "圣诞玫瑰", "嚏根草"],
+      "family": "毛茛科",
+      "category": "flowering",
+      "summary": "铁筷子是冬季开花的耐寒花卉，花形如玫瑰。",
+      "description": "铁筷子原产于欧洲和西亚，是著名的冬季开花植物。铁筷子叶片深绿常青，花朵在冬季和早春开放，形似玫瑰，故名'圣诞玫瑰'。铁筷子是极好的林地花园植物，也是难得的冬季观赏花卉。",
+      "origin": "欧洲、西亚",
+      "light_requirement": "low_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -20,
+      "temperature_max": 25,
+      "difficulty": 2,
+      "toxicity": "有毒",
+      "mature_size": "株高30-50厘米",
+      "growth_rate": "slow",
+      "blooming_season": "冬季至春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-061-1",
+          "cultivar_name": "紫色铁筷子",
+          "common_names": ["紫花铁筷子"],
+          "distinctive_features": ["花色深紫", "最经典品种", "耐寒性强"],
+          "parent_id": "sp-061"
+        },
+        {
+          "id": "cv-061-2",
+          "cultivar_name": "粉色铁筷子",
+          "common_names": ["粉花铁筷子"],
+          "distinctive_features": ["花色粉红", "柔和优雅", "受喜爱品种"],
+          "parent_id": "sp-061"
+        },
+        {
+          "id": "cv-061-3",
+          "cultivar_name": "绿色铁筷子",
+          "common_names": ["绿花铁筷子"],
+          "distinctive_features": ["花色淡绿", "清新独特", "稀有品种"],
+          "parent_id": "sp-061"
+        }
+      ]
+    },
+    {
+      "id": "sp-062",
+      "scientific_name": "Lobelia erinus",
+      "common_names": ["半边莲", "六倍利", "翠蝶花"],
+      "family": "桔梗科",
+      "category": "flowering",
+      "summary": "半边莲花小而密集，是著名的阳台花卉。",
+      "description": "半边莲原产于南非，是一种著名的阳台花卉。半边莲叶片细小，花朵虽小但花量极大，盛花时如蓝色花海。半边莲喜凉爽气候，适合春秋季种植，是窗台和阳台的常用花卉。",
+      "origin": "南非",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 25,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高15-30厘米",
+      "growth_rate": "fast",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-062-1",
+          "cultivar_name": "蓝色半边莲",
+          "common_names": ["蓝六倍利"],
+          "distinctive_features": ["花色深蓝", "最经典品种", "阳台常见"],
+          "parent_id": "sp-062"
+        },
+        {
+          "id": "cv-062-2",
+          "cultivar_name": "紫色半边莲",
+          "common_names": ["紫六倍利"],
+          "distinctive_features": ["花色紫红", "色彩艳丽", "常见品种"],
+          "parent_id": "sp-062"
+        },
+        {
+          "id": "cv-062-3",
+          "cultivar_name": "白色半边莲",
+          "common_names": ["白六倍利"],
+          "distinctive_features": ["花色纯白", "清新淡雅", "如白色花海"],
+          "parent_id": "sp-062"
+        },
+        {
+          "id": "cv-062-4",
+          "cultivar_name": "垂吊半边莲",
+          "common_names": ["悬挂六倍利"],
+          "distinctive_features": ["枝条垂吊", "适合悬挂", "立体效果好"],
+          "parent_id": "sp-062"
+        }
+      ]
+    },
+    {
+      "id": "sp-063",
+      "scientific_name": "Impatiens walleriana",
+      "common_names": ["凤仙花", "指甲花", "急性子"],
+      "family": "凤仙花科",
+      "category": "flowering",
+      "summary": "凤仙花色彩丰富，是常见的夏秋季花卉。",
+      "description": "凤仙花原产于非洲东部热带地区，是常见的夏秋季花卉。凤仙花叶片互生，花朵腋生，有红、粉、紫、白等色及复色。凤仙花果实成熟时会自动开裂弹出种子，故名'急性子'。",
+      "origin": "非洲东部热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高20-60厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-063-1",
+          "cultivar_name": "普通凤仙花",
+          "common_names": ["指甲花"],
+          "distinctive_features": ["花色丰富", "最常见品种", "适应性强"],
+          "parent_id": "sp-063"
+        },
+        {
+          "id": "cv-063-2",
+          "cultivar_name": "重瓣凤仙花",
+          "common_names": ["玫瑰凤仙"],
+          "distinctive_features": ["花瓣层层叠叠", "花型如玫瑰", "最受欢迎"],
+          "parent_id": "sp-063"
+        },
+        {
+          "id": "cv-063-3",
+          "cultivar_name": "苏丹凤仙花",
+          "common_names": ["新几内亚凤仙"],
+          "distinctive_features": ["花大色艳", "叶片带彩", "较为高级"],
+          "parent_id": "sp-063"
+        }
+      ]
+    },
+    {
+      "id": "sp-064",
+      "scientific_name": "Petunia hybrida",
+      "common_names": ["矮牵牛", "碧冬茄", "撞羽朝颜"],
+      "family": "茄科",
+      "category": "flowering",
+      "summary": "矮牵牛花大色艳，是世界著名的阳台花卉。",
+      "description": "矮牵牛原产于南美洲，是世界著名的阳台花卉。矮牵牛花朵如喇叭，有红、粉、紫、白、黄等色及条纹、斑点等复色。矮牵牛花期长、适应性强，是春夏季最重要的观赏花卉之一。",
+      "origin": "南美洲",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高20-40厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-064-1",
+          "cultivar_name": "单瓣矮牵牛",
+          "common_names": ["单瓣碧冬茄"],
+          "distinctive_features": ["花瓣单层", "花型如喇叭", "经典品种"],
+          "parent_id": "sp-064"
+        },
+        {
+          "id": "cv-064-2",
+          "cultivar_name": "重瓣矮牵牛",
+          "common_names": ["大花碧冬茄"],
+          "distinctive_features": ["花瓣层层叠叠", "花大色艳", "最受欢迎"],
+          "parent_id": "sp-064"
+        },
+        {
+          "id": "cv-064-3",
+          "cultivar_name": "星空矮牵牛",
+          "common_names": ["星点矮牵牛"],
+          "distinctive_features": ["花瓣有星点", "如星空般璀璨", "变异品种"],
+          "parent_id": "sp-064"
+        },
+        {
+          "id": "cv-064-4",
+          "cultivar_name": "垂吊矮牵牛",
+          "common_names": ["悬挂矮牵牛"],
+          "distinctive_features": ["枝条垂吊", "适合悬挂", "瀑布效果"],
+          "parent_id": "sp-064"
+        }
+      ]
+    },
+    {
+      "id": "sp-065",
+      "scientific_name": "Salvia splendens",
+      "common_names": ["一串红", "爆仗红", "象牙红"],
+      "family": "唇形科",
+      "category": "flowering",
+      "summary": "一串红花序修长如炮仗，是常见的节日花卉。",
+      "description": "一串红原产于巴西，是常见的节日花卉和庭院植物。一串红茎四棱，叶片对生，花序顶生修长，红色小花紧密排列，形如炮仗，故名'爆仗红'。一串红喜阳光充足，花期长，是重要的国庆节装饰花卉。",
+      "origin": "巴西",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-80厘米",
+      "growth_rate": "fast",
+      "blooming_season": "夏秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-065-1",
+          "cultivar_name": "红色一串红",
+          "common_names": ["普通一串红"],
+          "distinctive_features": ["花色大红色", "最经典品种", "节日常见"],
+          "parent_id": "sp-065"
+        },
+        {
+          "id": "cv-065-2",
+          "cultivar_name": "紫色一串红",
+          "common_names": ["紫一串红"],
+          "distinctive_features": ["花色蓝紫", "较为独特", "园林常用"],
+          "parent_id": "sp-065"
+        },
+        {
+          "id": "cv-065-3",
+          "cultivar_name": "白色一串红",
+          "common_names": ["白一串红"],
+          "distinctive_features": ["花色纯白", "清新淡雅", "较少见"],
+          "parent_id": "sp-065"
+        }
+      ]
+    },
+    {
+      "id": "sp-066",
+      "scientific_name": "Coleus scutellarioides",
+      "common_names": ["彩叶草", "锦紫苏", "洋紫苏"],
+      "family": "唇形科",
+      "category": "foliage",
+      "summary": "彩叶草叶片色彩斑斓，是著名的观叶植物。",
+      "description": "彩叶草原产于东南亚和澳大利亚热带地区，是著名的观叶植物。彩叶草叶片对生，形状似薄荷但色彩极为丰富，有红、黄、橙、紫、绿等色及各种组合。彩叶草是极佳的配色植物，适合用于花坛和盆栽。",
+      "origin": "东南亚、澳大利亚热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-066-1",
+          "cultivar_name": "普通彩叶草",
+          "common_names": ["锦紫苏"],
+          "distinctive_features": ["色彩丰富", "最常见品种", "适应性强"],
+          "parent_id": "sp-066"
+        },
+        {
+          "id": "cv-066-2",
+          "cultivar_name": "红色彩叶草",
+          "common_names": ["红叶彩叶草"],
+          "distinctive_features": ["以红色为主", "如火焰般艳丽", "最受欢迎"],
+          "parent_id": "sp-066"
+        },
+        {
+          "id": "cv-066-3",
+          "cultivar_name": "黄色彩叶草",
+          "common_names": ["金叶彩叶草"],
+          "distinctive_features": ["以黄色为主", "明亮如金", "独特的配色"],
+          "parent_id": "sp-066"
+        }
+      ]
+    },
+    {
+      "id": "sp-067",
+      "scientific_name": "Codiaeum variegatum",
+      "common_names": ["变叶木", "洒金榕", "银桃"],
+      "family": "大戟科",
+      "category": "foliage",
+      "summary": "变叶木叶片形状和颜色多变，是著名的观叶植物。",
+      "description": "变叶木原产于马来西亚和太平洋群岛热带地区，是著名的观叶植物。变叶木叶片形状变化极大，有卵形、线形、戟形等，同时色彩也极为丰富，有红、黄、橙、紫、绿等色。变叶木是热带风情的代表植物。",
+      "origin": "马来西亚、太平洋群岛",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 35,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高50-200厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-067-1",
+          "cultivar_name": "红叶变叶木",
+          "common_names": ["红变叶木"],
+          "distinctive_features": ["以红色为主", "如火焰般艳丽", "最常见品种"],
+          "parent_id": "sp-067"
+        },
+        {
+          "id": "cv-067-2",
+          "cultivar_name": "黄叶变叶木",
+          "common_names": ["金叶变叶木"],
+          "distinctive_features": ["以黄色为主", "明亮耀眼", "独特品种"],
+          "parent_id": "sp-067"
+        },
+        {
+          "id": "cv-067-3",
+          "cultivar_name": "彩叶变叶木",
+          "common_names": ["洒金榕"],
+          "distinctive_features": ["多色混杂", "变化丰富", "最具观赏性"],
+          "parent_id": "sp-067"
+        }
+      ]
+    },
+    {
+      "id": "sp-068",
+      "scientific_name": "Yucca filamentosa",
+      "common_names": ["丝兰", "剑麻", "凤尾兰"],
+      "family": "天门冬科",
+      "category": "foliage",
+      "summary": "丝兰叶片如剑花如铃，是常见的庭院绿植。",
+      "description": "丝兰原产于北美洲南部和加勒比海地区，是常见的庭院绿植。丝兰叶片灰绿色如剑，密生呈莲座状，花茎高大，花朵白色如铃下垂。丝兰生命力顽强，耐旱耐寒，是岩石园和干旱地区的理想植物。",
+      "origin": "北美洲南部、加勒比海地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": -20,
+      "temperature_max": 40,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高60-100厘米",
+      "growth_rate": "slow",
+      "blooming_season": "夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-068-1",
+          "cultivar_name": "普通丝兰",
+          "common_names": ["凤尾兰"],
+          "distinctive_features": ["叶片灰绿", "最经典品种", "适应性强"],
+          "parent_id": "sp-068"
+        },
+        {
+          "id": "cv-068-2",
+          "cultivar_name": "金边丝兰",
+          "common_names": ["花叶丝兰"],
+          "distinctive_features": ["叶片边缘金黄色", "观赏性更高", "变异品种"],
+          "parent_id": "sp-068"
+        },
+        {
+          "id": "cv-068-3",
+          "cultivar_name": "银边丝兰",
+          "common_names": ["银叶丝兰"],
+          "distinctive_features": ["叶片边缘银白色", "清雅脱俗", "独特品种"],
+          "parent_id": "sp-068"
+        }
+      ]
+    },
+    {
+      "id": "sp-069",
+      "scientific_name": "Phoenix roebelenii",
+      "common_names": ["散尾葵", "黄椰子", "裂叶幸福葵"],
+      "family": "棕榈科",
+      "category": "palm",
+      "summary": "散尾葵姿态优美，是常见的室内观叶棕榈。",
+      "description": "散尾葵原产于马达加斯加，是常见的室内观叶棕榈。散尾葵茎干丛生，叶片羽状全裂，姿态优雅婆娑。散尾葵喜温暖湿润环境，不耐阳光直射，是理想的室内绿植，可增加空气湿度。",
+      "origin": "马达加斯加",
+      "light_requirement": "low_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高1.5-3米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-069-1",
+          "cultivar_name": "普通散尾葵",
+          "common_names": ["散尾葵"],
+          "distinctive_features": ["羽状叶", "最常见品种", "室内常见"],
+          "parent_id": "sp-069"
+        },
+        {
+          "id": "cv-069-2",
+          "cultivar_name": "斑叶散尾葵",
+          "common_names": ["花叶散尾葵"],
+          "distinctive_features": ["叶片有黄色斑纹", "观赏性更高", "变异品种"],
+          "parent_id": "sp-069"
+        }
+      ]
+    },
+    {
+      "id": "sp-070",
+      "scientific_name": "Livistona chinensis",
+      "common_names": ["蒲葵", "扇叶葵", "葵树"],
+      "family": "棕榈科",
+      "category": "palm",
+      "summary": "蒲葵叶片如扇，是中国南方常见的棕榈植物。",
+      "description": "蒲葵原产于中国南部和日本，是南方常见的棕榈植物。蒲葵叶片大如扇，裂片顶端下垂，形态独特。蒲葵在中国有悠久的栽培历史，其叶可制作蒲扇。蒲葵树形优美，是常见的庭院和行道树种。",
+      "origin": "中国南部、日本",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高可达5-10米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-070-1",
+          "cultivar_name": "普通蒲葵",
+          "common_names": ["扇叶葵"],
+          "distinctive_features": ["叶片如扇", "最经典品种", "南方常见"],
+          "parent_id": "sp-070"
+        },
+        {
+          "id": "cv-070-2",
+          "cultivar_name": "金边蒲葵",
+          "common_names": ["花叶蒲葵"],
+          "distinctive_features": ["叶片边缘金黄色", "观赏性更高", "较为稀有"],
+          "parent_id": "sp-070"
+        }
+      ]
+    },
+    {
+      "id": "sp-071",
+      "scientific_name": "Adiantum capillus-veneris",
+      "common_names": ["铁线蕨", "菱叶铁线蕨"],
+      "family": "铁线蕨科",
+      "category": "fern",
+      "summary": "铁线蕨叶片如发丝，是最优雅的蕨类植物。",
+      "description": "铁线蕨分布于全球温带和热带地区，是一种优雅的蕨类植物。铁线蕨叶片薄如蝉翼，细裂如发丝，叶柄细长如铁丝。铁线蕨喜阴湿环境，忌阳光直射，是理想的室内阴生植物和浴室绿植。",
+      "origin": "全球温带及热带地区",
+      "light_requirement": "low_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 25,
+      "difficulty": 3,
+      "toxicity": "无毒",
+      "mature_size": "株高20-40厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-071-1",
+          "cultivar_name": "普通铁线蕨",
+          "common_names": ["铁线蕨"],
+          "distinctive_features": ["叶片细裂", "最经典品种", "较难养护"],
+          "parent_id": "sp-071"
+        },
+        {
+          "id": "cv-071-2",
+          "cultivar_name": "宽叶铁线蕨",
+          "common_names": ["大叶铁线蕨"],
+          "distinctive_features": ["裂叶较宽", "相对好养", "适合新手"],
+          "parent_id": "sp-071"
+        }
+      ]
+    },
+    {
+      "id": "sp-072",
+      "scientific_name": "Asplenium nidus",
+      "common_names": ["鸟巢蕨", "巢蕨", "山苏花"],
+      "family": "铁角蕨科",
+      "category": "fern",
+      "summary": "鸟巢蕨叶片如鸟巢，是独特的观叶蕨类。",
+      "description": "鸟巢蕨原产于热带亚洲和澳大利亚，是独特的观叶蕨类。鸟巢蕨叶片宽带状，簇生于根茎顶端，展开后如鸟巢状。鸟巢蕨喜阴湿环境，是理想的室内观叶植物，也可附着在朽木上形成独特的装饰效果。",
+      "origin": "热带亚洲、澳大利亚",
+      "light_requirement": "low_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高50-80厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-072-1",
+          "cultivar_name": "普通鸟巢蕨",
+          "common_names": ["巢蕨"],
+          "distinctive_features": ["叶片宽带状", "最经典品种", "室内常见"],
+          "parent_id": "sp-072"
+        },
+        {
+          "id": "cv-072-2",
+          "cultivar_name": "波叶鸟巢蕨",
+          "common_names": ["卷叶巢蕨"],
+          "distinctive_features": ["叶片边缘波状", "形态独特", "较为稀有"],
+          "parent_id": "sp-072"
+        }
+      ]
+    },
+    {
+      "id": "sp-073",
+      "scientific_name": "Platycerium bifurcatum",
+      "common_names": ["鹿角蕨", "蝙蝠蕨", "鹿角兰"],
+      "family": "水龙骨科",
+      "category": "fern",
+      "summary": "鹿角蕨叶片如鹿角，是著名的悬挂型蕨类。",
+      "description": "鹿角蕨原产于澳大利亚和热带亚洲，是著名的悬挂型蕨类。鹿角蕨有两种叶片：一种为扁平的盾形叶，贴附于生长介质；另一种为分叉如鹿角的孢子叶，垂吊生长。鹿角蕨喜温暖湿润，常附着于朽木或吊盆中观赏。",
+      "origin": "澳大利亚、热带亚洲",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高50-90厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-073-1",
+          "cultivar_name": "普通鹿角蕨",
+          "common_names": ["二叉鹿角蕨"],
+          "distinctive_features": ["孢子叶二叉分叉", "最经典品种", "最常见"],
+          "parent_id": "sp-073"
+        },
+        {
+          "id": "cv-073-2",
+          "cultivar_name": "女王鹿角蕨",
+          "common_names": ["巨大鹿角蕨"],
+          "distinctive_features": ["孢子叶更大", "更为壮观", "较为名贵"],
+          "parent_id": "sp-073"
+        },
+        {
+          "id": "cv-073-3",
+          "cultivar_name": "爪哇鹿角蕨",
+          "common_names": ["爪哇鹿角蕨"],
+          "distinctive_features": ["孢子叶爪状", "形态独特", "适合新手"],
+          "parent_id": "sp-073"
+        }
+      ]
+    },
+    {
+      "id": "sp-074",
+      "scientific_name": "Nephrolepis biserrata",
+      "common_names": ["大叶凤尾蕨", "富贵蕨", "凤尾蕨"],
+      "family": "肾蕨科",
+      "category": "fern",
+      "summary": "大叶凤尾蕨叶片宽大，是常见的室内观叶蕨类。",
+      "description": "大叶凤尾蕨广泛分布于热带和亚热带地区，是常见的室内观叶蕨类。叶片宽大，一回羽状复叶，小叶镰刀状。凤尾蕨喜阴湿环境，对空气净化有较好效果，是理想的室内绿植。",
+      "origin": "热带和亚热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 28,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高50-80厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-074-1",
+          "cultivar_name": "普通凤尾蕨",
+          "common_names": ["凤尾蕨"],
+          "distinctive_features": ["叶片宽大", "最经典品种", "室内常见"],
+          "parent_id": "sp-074"
+        },
+        {
+          "id": "cv-074-2",
+          "cultivar_name": "皱叶凤尾蕨",
+          "common_names": ["卷叶凤尾蕨"],
+          "distinctive_features": ["叶片边缘卷曲", "形态独特", "观赏性高"],
+          "parent_id": "sp-074"
+        }
+      ]
+    },
+    {
+      "id": "sp-075",
+      "scientific_name": "Pilea cadierei",
+      "common_names": ["冷水花", "花叶冷水花", "白雪草"],
+      "family": "荨麻科",
+      "category": "foliage",
+      "summary": "冷水花叶片银白斑纹如雪，是小巧的观叶植物。",
+      "description": "冷水花原产于越南和中国西南部，是一种小巧的观叶植物。冷水花叶片椭圆形，有银白色的纵向斑纹，对生整齐。冷水花株型小巧紧凑，适合桌面和窗台，是理想的微型绿植。",
+      "origin": "越南、中国西南部",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "high",
+      "temperature_min": 15,
+      "temperature_max": 28,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高20-40厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-075-1",
+          "cultivar_name": "普通冷水花",
+          "common_names": ["花叶冷水花"],
+          "distinctive_features": ["银白斑纹", "最经典品种", "桌面常见"],
+          "parent_id": "sp-075"
+        },
+        {
+          "id": "cv-075-2",
+          "cultivar_name": "小叶冷水花",
+          "common_names": ["迷你冷水花"],
+          "distinctive_features": ["叶片更小", "株型紧凑", "适合微盆栽"],
+          "parent_id": "sp-075"
+        },
+        {
+          "id": "cv-075-3",
+          "cultivar_name": "泡叶冷水花",
+          "common_names": ["气泡冷水花"],
+          "distinctive_features": ["叶片有泡状凸起", "质感独特", "变异品种"],
+          "parent_id": "sp-075"
+        }
+      ]
+    },
+    {
+      "id": "sp-076",
+      "scientific_name": "Begonia semperflorens",
+      "common_names": ["四季海棠", "玻璃翠", "瓜子海棠"],
+      "family": "秋海棠科",
+      "category": "flowering",
+      "summary": "四季海棠花期长，是常见的室内外观赏花卉。",
+      "description": "四季海棠原产于南美洲巴西等地，是一种花期极长的观赏植物。四季海棠叶片卵圆形，有绿色和铜色之分，花朵小而密集，有红、粉、白等色。四季海棠喜阳光，是常见的阳台花卉和园林植物。",
+      "origin": "南美洲巴西",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高20-40厘米",
+      "growth_rate": "fast",
+      "blooming_season": "全年可开花",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-076-1",
+          "cultivar_name": "红色四季海棠",
+          "common_names": ["红玻璃翠"],
+          "distinctive_features": ["花色大红", "最经典品种", "最常见"],
+          "parent_id": "sp-076"
+        },
+        {
+          "id": "cv-076-2",
+          "cultivar_name": "粉色四季海棠",
+          "common_names": ["粉玻璃翠"],
+          "distinctive_features": ["花色粉红", "清雅柔和", "受喜爱品种"],
+          "parent_id": "sp-076"
+        },
+        {
+          "id": "cv-076-3",
+          "cultivar_name": "白色四季海棠",
+          "common_names": ["白玻璃翠"],
+          "distinctive_features": ["花色纯白", "清新脱俗", "较少见"],
+          "parent_id": "sp-076"
+        },
+        {
+          "id": "cv-076-4",
+          "cultivar_name": "铜叶四季海棠",
+          "common_names": ["红叶四季海棠"],
+          "distinctive_features": ["叶片铜红色", "花叶俱美", "观赏价值高"],
+          "parent_id": "sp-076"
+        }
+      ]
+    },
+    {
+      "id": "sp-077",
+      "scientific_name": "Calathea orbifolia",
+      "common_names": ["圆叶竹芋", "青苹果竹芋", "条纹竹芋"],
+      "family": "竹芋科",
+      "category": "foliage",
+      "summary": "圆叶竹芋叶片如油画，是优雅的观叶植物。",
+      "description": "圆叶竹芋原产于南美洲，是竹芋科中叶片最美的品种之一。圆叶竹芋叶片圆形，有浅绿色和深绿色交替的横向条纹，质感如丝绒。圆叶竹芋喜阴湿，是理想的室内观叶植物。",
+      "origin": "南美洲",
+      "light_requirement": "low_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 28,
+      "difficulty": 3,
+      "toxicity": "无毒",
+      "mature_size": "株高40-60厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-077-1",
+          "cultivar_name": "普通圆叶竹芋",
+          "common_names": ["青苹果竹芋"],
+          "distinctive_features": ["绿色条纹", "最经典品种", "最受欢迎"],
+          "parent_id": "sp-077"
+        },
+        {
+          "id": "cv-077-2",
+          "cultivar_name": "银边圆叶竹芋",
+          "common_names": ["银叶竹芋"],
+          "distinctive_features": ["叶片银白色边缘", "更为华丽", "较为稀有"],
+          "parent_id": "sp-077"
+        }
+      ]
+    },
+    {
+      "id": "sp-078",
+      "scientific_name": "Maranta leuconeura",
+      "common_names": [" Prayer Plant", "竹芋", "祈祷草"],
+      "family": "竹芋科",
+      "category": "foliage",
+      "summary": "竹芋叶片夜间会立起如祈祷，是独特的观叶植物。",
+      "description": "竹芋原产于南美洲热带雨林，是著名的观叶植物。竹芋叶片有美丽的斑纹，白天平展夜间立起，故名'祈祷草'。竹芋是理想的室内观叶植物，其独特的运动特性也很有趣。",
+      "origin": "南美洲热带雨林",
+      "light_requirement": "low_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 28,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高30-40厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-078-1",
+          "cultivar_name": "红脉竹芋",
+          "common_names": ["红脉竹芋"],
+          "distinctive_features": ["叶脉红色", "最经典品种", "夜间会动"],
+          "parent_id": "sp-078"
+        },
+        {
+          "id": "cv-078-2",
+          "cultivar_name": "白脉竹芋",
+          "common_names": ["白脉竹芋"],
+          "distinctive_features": ["叶脉白色", "清雅脱俗", "变异品种"],
+          "parent_id": "sp-078"
+        },
+        {
+          "id": "cv-078-3",
+          "cultivar_name": "黑脉竹芋",
+          "common_names": ["黑脉竹芋"],
+          "distinctive_features": ["叶脉深色", "对比明显", "独特品种"],
+          "parent_id": "sp-078"
+        }
+      ]
+    },
+    {
+      "id": "sp-079",
+      "scientific_name": "Stromanthe sanguinea",
+      "common_names": ["紫背竹芋", "血叶竹芋", "三色竹芋"],
+      "family": "竹芋科",
+      "category": "foliage",
+      "summary": "紫背竹芋叶背紫红，是色彩对比强烈的观叶植物。",
+      "description": "紫背竹芋原产于南美洲巴西等地，是一种色彩艳丽的观叶植物。紫背竹芋叶片正面绿色，背面紫红色，色彩对比强烈。紫背竹芋与竹芋同科，习性相似，也具有夜间叶片立起的特性。",
+      "origin": "南美洲巴西",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 18,
+      "temperature_max": 28,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高40-60厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-079-1",
+          "cultivar_name": "普通紫背竹芋",
+          "common_names": ["血叶竹芋"],
+          "distinctive_features": ["叶背紫红", "最经典品种", "色彩艳丽"],
+          "parent_id": "sp-079"
+        },
+        {
+          "id": "cv-079-2",
+          "cultivar_name": "彩叶紫背竹芋",
+          "common_names": ["三色竹芋"],
+          "distinctive_features": ["叶片有粉红绿色", "色彩丰富", "变异品种"],
+          "parent_id": "sp-079"
+        }
+      ]
+    },
+    {
+      "id": "sp-081",
+      "scientific_name": "Aglaonema commutatum",
+      "common_names": ["粗肋草", "万年红", "广东万年青"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "粗肋草叶片斑纹美丽，是耐阴的观叶植物。",
+      "description": "粗肋草原产于东南亚热带地区，是著名的室内观叶植物。粗肋草叶片椭圆形，有绿色和银灰色的斑纹，变化丰富。粗肋草极其耐阴，是最适合新手养的室内绿植之一。",
+      "origin": "东南亚热带地区",
+      "light_requirement": "low_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-081-1",
+          "cultivar_name": "普通粗肋草",
+          "common_names": ["广东万年青"],
+          "distinctive_features": ["叶片有斑纹", "最经典品种", "极易养护"],
+          "parent_id": "sp-081"
+        },
+        {
+          "id": "cv-081-2",
+          "cultivar_name": "银后粗肋草",
+          "common_names": ["银后万年红"],
+          "distinctive_features": ["叶片银白色为主", "高雅典雅", "最受欢迎"],
+          "parent_id": "sp-081"
+        },
+        {
+          "id": "cv-081-3",
+          "cultivar_name": "红叶粗肋草",
+          "common_names": ["红背万年青"],
+          "distinctive_features": ["叶背红色", "叶片有红斑", "色彩艳丽"],
+          "parent_id": "sp-081"
+        },
+        {
+          "id": "cv-081-4",
+          "cultivar_name": "爪哇粗肋草",
+          "common_names": ["雅丽万年青"],
+          "distinctive_features": ["叶片细长斑纹美", "形态优雅", "较为稀有"],
+          "parent_id": "sp-081"
+        }
+      ]
+    },
+    {
+      "id": "sp-082",
+      "scientific_name": "Syngonium podophyllum",
+      "common_names": ["合果芋", "箭叶芋", "白蝴蝶"],
+      "family": "天南星科",
+      "category": "foliage",
+      "summary": "合果芋叶片如箭头，是常见的室内观叶藤本。",
+      "description": "合果芋原产于南美洲热带地区，是常见的室内观叶植物。合果芋幼叶呈箭头形，成叶分裂如掌，有绿色和粉白色等品种。合果芋既可作为垂吊植物，也可攀援生长，适应性强。",
+      "origin": "南美洲热带地区",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "藤长可达1-2米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-082-1",
+          "cultivar_name": "绿色合果芋",
+          "common_names": ["普通合果芋"],
+          "distinctive_features": ["叶片全绿色", "最经典品种", "适应性强"],
+          "parent_id": "sp-082"
+        },
+        {
+          "id": "cv-082-2",
+          "cultivar_name": "白斑合果芋",
+          "common_names": ["白蝴蝶合果芋"],
+          "distinctive_features": ["叶片有白色斑纹", "如白色蝴蝶", "最受喜爱"],
+          "parent_id": "sp-082"
+        },
+        {
+          "id": "cv-082-3",
+          "cultivar_name": "粉红合果芋",
+          "common_names": ["红叶合果芋"],
+          "distinctive_features": ["叶片粉红色", "色彩艳丽", "独特品种"],
+          "parent_id": "sp-082"
+        },
+        {
+          "id": "cv-082-4",
+          "cultivar_name": "蓝精灵合果芋",
+          "common_names": ["蓝精灵"],
+          "distinctive_features": ["叶片蓝绿色", "色彩独特", "变异品种"],
+          "parent_id": "sp-082"
+        }
+      ]
+    },
+    {
+      "id": "sp-083",
+      "scientific_name": "Scindapsus pictus",
+      "common_names": ["珍珠椒草", "斑叶椒草", "银斑椒草"],
+      "family": "胡椒科",
+      "category": "foliage",
+      "summary": "珍珠椒草叶片有银色斑点，是优雅的观叶植物。",
+      "description": "珍珠椒草原产于东南亚热带森林，是优雅的室内观叶植物。珍珠椒草叶片心形，有银白色的斑点或斑块，光泽如丝绸。珍珠椒草株型小巧，适合桌面和悬挂。",
+      "origin": "东南亚热带森林",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 28,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高15-30厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-083-1",
+          "cultivar_name": "银色椒草",
+          "common_names": ["银斑椒草"],
+          "distinctive_features": ["叶片有银色斑点", "最经典品种", "桌面常见"],
+          "parent_id": "sp-083"
+        },
+        {
+          "id": "cv-083-2",
+          "cultivar_name": "绿叶椒草",
+          "common_names": ["纯绿椒草"],
+          "distinctive_features": ["叶片全绿色", "无斑点", "较为稀有"],
+          "parent_id": "sp-083"
+        }
+      ]
+    },
+    {
+      "id": "sp-084",
+      "scientific_name": "Hedera helix",
+      "common_names": ["常春藤", "洋常春藤", "英国常春藤"],
+      "family": "五加科",
+      "category": "foliage",
+      "summary": "常春藤是经典的垂吊和攀援绿植，四季常青。",
+      "description": "常春藤原产于欧洲和西亚，是经典的室内绿植。常春藤叶片掌状分裂，藤蔓可攀援或垂吊，四季常青。常春藤被认为是净化空气的高手，能吸收甲醛和苯，是理想的室内绿植。",
+      "origin": "欧洲、西亚",
+      "light_requirement": "low_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 25,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "藤长可达数米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-084-1",
+          "cultivar_name": "普通常春藤",
+          "common_names": ["英国常春藤"],
+          "distinctive_features": ["掌状叶", "最经典品种", "最常见"],
+          "parent_id": "sp-084"
+        },
+        {
+          "id": "cv-084-2",
+          "cultivar_name": "金边常春藤",
+          "common_names": ["花叶常春藤"],
+          "distinctive_features": ["叶片边缘金黄色", "色彩艳丽", "最受喜爱"],
+          "parent_id": "sp-084"
+        },
+        {
+          "id": "cv-084-3",
+          "cultivar_name": "银边常春藤",
+          "common_names": ["银叶常春藤"],
+          "distinctive_features": ["叶片边缘银白色", "清雅脱俗", "变异品种"],
+          "parent_id": "sp-084"
+        },
+        {
+          "id": "cv-084-4",
+          "cultivar_name": "卷叶常春藤",
+          "common_names": ["卷叶藤"],
+          "distinctive_features": ["叶片卷曲", "形态独特", "较为稀奇"],
+          "parent_id": "sp-084"
+        }
+      ]
+    },
+    {
+      "id": "sp-085",
+      "scientific_name": "Tradescantia zebrina",
+      "common_names": ["紫竹梅", "吊竹梅", "紫罗兰"],
+      "family": "鸭跖草科",
+      "category": "foliage",
+      "summary": "紫竹梅叶片紫红如竹，是常见的垂吊植物。",
+      "description": "紫竹梅原产于墨西哥和南美洲，是一种常见的垂吊植物。紫竹梅叶片卵圆形，正面紫绿色有银色条纹，背面紫红色。紫竹梅生长迅速，适应性强，是理想的垂吊绿植。",
+      "origin": "墨西哥、南美洲",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "藤长可达30-60厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-085-1",
+          "cultivar_name": "普通紫竹梅",
+          "common_names": ["紫竹梅"],
+          "distinctive_features": ["紫绿相间", "最经典品种", "最常见"],
+          "parent_id": "sp-085"
+        },
+        {
+          "id": "cv-085-2",
+          "cultivar_name": "绿色紫竹梅",
+          "common_names": ["绿叶紫竹梅"],
+          "distinctive_features": ["叶片绿色为主", "无紫色", "变异品种"],
+          "parent_id": "sp-085"
+        },
+        {
+          "id": "cv-085-3",
+          "cultivar_name": "三色紫竹梅",
+          "common_names": ["三色吊竹梅"],
+          "distinctive_features": ["绿紫白三色", "色彩丰富", "观赏性高"],
+          "parent_id": "sp-085"
+        }
+      ]
+    },
+    {
+      "id": "sp-086",
+      "scientific_name": "Senecio rowleyanus",
+      "common_names": ["珍珠吊兰", "佛珠吊兰", "绿铃"],
+      "family": "菊科",
+      "category": "succulent",
+      "summary": "珍珠吊兰叶片如珍珠串连，是最美的垂吊多肉。",
+      "description": "珍珠吊兰原产于南非，是一种垂吊型多肉植物。珍珠吊兰的茎叶细长下垂，叶片呈圆球形，如同一串串绿色的珍珠。珍珠吊兰形态独特优美，是最受欢迎的垂吊多肉植物之一。",
+      "origin": "南非",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "藤长可达60-100厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-086-1",
+          "cultivar_name": "普通珍珠吊兰",
+          "common_names": ["佛珠吊兰"],
+          "distinctive_features": ["圆球形叶片", "最经典品种", "最受欢迎"],
+          "parent_id": "sp-086"
+        },
+        {
+          "id": "cv-086-2",
+          "cultivar_name": "弦月",
+          "common_names": ["绿之铃"],
+          "distinctive_features": ["叶片如新月", "形似水滴", "独特品种"],
+          "parent_id": "sp-086"
+        },
+        {
+          "id": "cv-086-3",
+          "cultivar_name": "紫弦月",
+          "common_names": ["紫叶珍珠吊兰"],
+          "distinctive_features": ["叶片带紫色", "光照足时更艳", "变异品种"],
+          "parent_id": "sp-086"
+        }
+      ]
+    },
+    {
+      "id": "sp-087",
+      "scientific_name": "Crassula ovata",
+      "common_names": ["玉树", "燕子掌", "景天树"],
+      "family": "景天科",
+      "category": "succulent",
+      "summary": "玉树叶片肥厚如玉石，是最容易养成老桩的多肉植物。",
+      "description": "玉树原产于南非，因其叶片肥厚圆润如玉石而得名。玉树茎干粗壮木质化，可养成优美的老桩盆景。玉树寿命极长，民间有'玉树临风'的说法，是寓意吉祥的室内绿植。",
+      "origin": "南非",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高可达1-2米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-087-1",
+          "cultivar_name": "普通玉树",
+          "common_names": ["玉树"],
+          "distinctive_features": ["叶片绿色", "最常见品种", "可养成老桩"],
+          "parent_id": "sp-087"
+        },
+        {
+          "id": "cv-087-2",
+          "cultivar_name": "黄金玉树",
+          "common_names": ["金叶玉树"],
+          "distinctive_features": ["叶片金黄色", "光照足时更艳", "寓意好"],
+          "parent_id": "sp-087"
+        },
+        {
+          "id": "cv-087-3",
+          "cultivar_name": "筒叶玉树",
+          "common_names": ["胡蝶玉树"],
+          "distinctive_features": ["叶片圆柱形", "形似蝴蝶", "形态独特"],
+          "parent_id": "sp-087"
+        },
+        {
+          "id": "cv-087-4",
+          "cultivar_name": "落日之雁",
+          "common_names": ["花月锦"],
+          "distinctive_features": ["叶片有三色", "绿黄粉相间", "观赏价值高"],
+          "parent_id": "sp-087"
+        }
+      ]
+    },
+    {
+      "id": "sp-088",
+      "scientific_name": "Echeveria lili",
+      "common_names": ["百合丽", "丽娜"],
+      "family": "景天科",
+      "category": "succulent",
+      "summary": "百合丽如莲花绽放，是美丽的莲座状多肉。",
+      "description": "百合丽是景天科拟石莲属的多肉植物，因其莲座状形态如百合花而得名。百合丽叶片匙状，排列成莲座形，叶尖红色，整体如一朵精雕细琢的莲花。百合丽是深受喜爱的多肉品种。",
+      "origin": "墨西哥",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "直径10-15厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-088-1",
+          "cultivar_name": "普通百合丽",
+          "common_names": ["百合丽"],
+          "distinctive_features": ["叶尖红色", "最经典品种", "最常见"],
+          "parent_id": "sp-088"
+        },
+        {
+          "id": "cv-088-2",
+          "cultivar_name": "粉蓝百合丽",
+          "common_names": ["粉蓝丽娜"],
+          "distinctive_features": ["叶色偏粉蓝", "状态更美", "韩国进口品种"],
+          "parent_id": "sp-088"
+        },
+        {
+          "id": "cv-088-3",
+          "cultivar_name": "厚叶百合丽",
+          "common_names": ["厚叶丽娜"],
+          "distinctive_features": ["叶片更厚", "株型更圆润", "状态更佳"],
+          "parent_id": "sp-088"
+        }
+      ]
+    },
+    {
+      "id": "sp-089",
+      "scientific_name": "Gymnocalycium mihanovichii",
+      "common_names": ["绯花玉", "瑞云", "仙人球"],
+      "family": "仙人掌科",
+      "category": "succulent",
+      "summary": "绯花玉是彩草仙人球，开花极其美丽。",
+      "description": "绯花玉原产于南美洲，是仙人掌科裸萼球属的多肉植物。绯花玉球体较小，刺座有毛，但最著名的是其绚丽的的花朵。绯花玉花朵大而美，有红、粉、紫等色，是最受喜爱的仙人球之一。",
+      "origin": "南美洲",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "直径5-10厘米",
+      "growth_rate": "slow",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-089-1",
+          "cultivar_name": "普通绯花玉",
+          "common_names": ["瑞云丸"],
+          "distinctive_features": ["球体绿色", "刺座有毛", "最经典品种"],
+          "parent_id": "sp-089"
+        },
+        {
+          "id": "cv-089-2",
+          "cultivar_name": "红色绯花玉",
+          "common_names": ["红花瑞云"],
+          "distinctive_features": ["花色大红", "最受欢迎", "热销品种"],
+          "parent_id": "sp-089"
+        },
+        {
+          "id": "cv-089-3",
+          "cultivar_name": "粉色绯花玉",
+          "common_names": ["粉花瑞云"],
+          "distinctive_features": ["花色粉红", "柔美优雅", "受喜爱品种"],
+          "parent_id": "sp-089"
+        }
+      ]
+    },
+    {
+      "id": "sp-090",
+      "scientific_name": "Gasteria ellaculata",
+      "common_names": ["沙鱼掌", "元宝花", "子宝"],
+      "family": "阿福花科",
+      "category": "succulent",
+      "summary": "沙鱼掌叶片如元宝，是寓意美好的多肉植物。",
+      "description": "沙鱼掌原产于南非，是阿福花科的多肉植物。沙鱼掌叶片肥厚多汁，排列成莲座形或对生，形如元宝。沙鱼掌生长缓慢，形态小巧可爱，是寓意'招财进宝'的多肉植物。",
+      "origin": "南非",
+      "light_requirement": "low_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "直径10-15厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-090-1",
+          "cultivar_name": "普通沙鱼掌",
+          "common_names": ["元宝花"],
+          "distinctive_features": ["叶片如元宝", "最经典品种", "寓意好"],
+          "parent_id": "sp-090"
+        },
+        {
+          "id": "cv-090-2",
+          "cultivar_name": "斑叶沙鱼掌",
+          "common_names": ["花叶元宝"],
+          "distinctive_features": ["叶片有斑纹", "观赏性更高", "变异品种"],
+          "parent_id": "sp-090"
+        }
+      ]
+    },
+    {
+      "id": "sp-091",
+      "scientific_name": "Haworthia fasciata",
+      "common_names": ["条纹十二卷", "锦鸡尾", "十二卷"],
+      "family": "百合科",
+      "category": "succulent",
+      "summary": "条纹十二卷叶片有白色条纹，是小巧的多肉植物。",
+      "description": "条纹十二卷原产于南非，是十二卷属中叶片有白色横纹的品种。条纹十二卷叶片呈莲座状排列，三角形叶片上有整齐的白色横纹。条纹十二卷株型小巧，适合桌面养护。",
+      "origin": "南非",
+      "light_requirement": "low_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "直径5-8厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-091-1",
+          "cultivar_name": "普通条纹十二卷",
+          "common_names": ["十二卷"],
+          "distinctive_features": ["白色横纹", "最经典品种", "桌面常见"],
+          "parent_id": "sp-091"
+        },
+        {
+          "id": "cv-091-2",
+          "cultivar_name": "大叶条纹十二卷",
+          "common_names": ["大叶十二卷"],
+          "distinctive_features": ["叶片较宽大", "条纹更明显", "变异品种"],
+          "parent_id": "sp-091"
+        }
+      ]
+    },
+    {
+      "id": "sp-092",
+      "scientific_name": "Lithops aucampiae",
+      "common_names": ["生石花", "石头玉", "屁眼玉"],
+      "family": "番杏科",
+      "category": "succulent",
+      "summary": "生石花形态如石头，是最像石头 的多肉植物。",
+      "description": "生石花原产于南非干旱地区，是番杏科的多肉植物。生石花两片肥厚的叶片合生在一起，形态和颜色都像小石头，以此来躲避食草动物。生石花每年会从顶部开花，非常奇特。",
+      "origin": "南非干旱地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 35,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "直径2-4厘米",
+      "growth_rate": "slow",
+      "blooming_season": "秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-092-1",
+          "cultivar_name": "普通生石花",
+          "common_names": ["生石花"],
+          "distinctive_features": ["如石头形态", "最经典品种", "最像石头"],
+          "parent_id": "sp-092"
+        },
+        {
+          "id": "cv-092-2",
+          "cultivar_name": "紫勋",
+          "common_names": ["紫勋生石花"],
+          "distinctive_features": ["紫红色品种", "色彩艳丽", "最受喜爱"],
+          "parent_id": "sp-092"
+        },
+        {
+          "id": "cv-092-3",
+          "cultivar_name": "绿福寿",
+          "common_names": ["绿福寿生石花"],
+          "distinctive_features": ["绿色品种", "清新独特", "变异品种"],
+          "parent_id": "sp-092"
+        },
+        {
+          "id": "cv-092-4",
+          "cultivar_name": "黄鸣弦",
+          "common_names": ["黄鸣弦生石花"],
+          "distinctive_features": ["黄色带红边", "色彩丰富", "高价品种"],
+          "parent_id": "sp-092"
+        }
+      ]
+    },
+    {
+      "id": "sp-093",
+      "scientific_name": "Ceropegia woodii",
+      "common_names": ["爱之蔓", "吊金钱", "心心相印"],
+      "family": "夹竹桃科",
+      "category": "succulent",
+      "summary": "爱之蔓叶片如心形，是浪漫的垂吊多肉。",
+      "description": "爱之蔓原产于南非和斯威士兰，是一种垂吊型多肉植物。爱之蔓茎叶细长下垂，叶片对生呈心形，粉绿色带有紫色纹路，如同一串串爱心。爱之蔓是著名的'心形'植物，寓意爱情美满。",
+      "origin": "南非、斯威士兰",
+      "light_requirement": "bright_indirect",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 10,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "藤长可达2-3米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-093-1",
+          "cultivar_name": "普通爱之蔓",
+          "common_names": ["吊金钱"],
+          "distinctive_features": ["心形叶片", "最经典品种", "寓意美好"],
+          "parent_id": "sp-093"
+        },
+        {
+          "id": "cv-093-2",
+          "cultivar_name": "锦爱之蔓",
+          "common_names": ["花叶爱之蔓"],
+          "distinctive_features": ["叶片有锦化", "色彩更丰富", "变异品种"],
+          "parent_id": "sp-093"
+        },
+        {
+          "id": "cv-093-3",
+          "cultivar_name": "迷你爱之蔓",
+          "common_names": ["小爱之蔓"],
+          "distinctive_features": ["叶片更小", "株型紧凑", "适合小盆栽"],
+          "parent_id": "sp-093"
+        }
+      ]
+    },
+    {
+      "id": "sp-094",
+      "scientific_name": "Ficus microcarpa",
+      "common_names": ["榕树", "细叶榕", "金钱榕"],
+      "family": "桑科",
+      "category": "tree",
+      "summary": "榕树树形优美气根飘逸，是常见的盆景材料。",
+      "description": "榕树原产于南亚、东南亚和澳大利亚热带地区，是著名的观赏树木。榕树树形优美，气根下垂如须，叶片革质有光泽。榕树是制作盆景的经典材料，象征'荣华富贵'。",
+      "origin": "南亚、东南亚、澳大利亚热带地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": 10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "对猫狗有毒",
+      "mature_size": "株高可达数米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-094-1",
+          "cultivar_name": "普通榕树",
+          "common_names": ["细叶榕"],
+          "distinctive_features": ["气根下垂", "最经典品种", "盆景常用"],
+          "parent_id": "sp-094"
+        },
+        {
+          "id": "cv-094-2",
+          "cultivar_name": "金边榕",
+          "common_names": ["花叶榕"],
+          "distinctive_features": ["叶片金边", "观赏性高", "较为稀有"],
+          "parent_id": "sp-094"
+        },
+        {
+          "id": "cv-094-3",
+          "cultivar_name": "金心榕",
+          "common_names": ["黄心榕"],
+          "distinctive_features": ["叶片黄心", "色彩独特", "变异品种"],
+          "parent_id": "sp-094"
+        }
+      ]
+    },
+    {
+      "id": "sp-095",
+      "scientific_name": "Podocarpus macrophylla",
+      "common_names": ["竹柏", "罗汉松", "土杉"],
+      "family": "罗汉松科",
+      "category": "tree",
+      "summary": "竹柏叶如竹柏清雅，是常见的室内观叶乔木。",
+      "description": "竹柏原产于中国、日本和东南亚，是一种常绿乔木。竹柏叶片卵状椭圆形，对生或近对生，形态略似竹叶但质地更厚。竹柏树形优美，是常见的盆景材料和庭院绿植。",
+      "origin": "中国、日本、东南亚",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高可达2-3米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-095-1",
+          "cultivar_name": "普通竹柏",
+          "common_names": ["罗汉松"],
+          "distinctive_features": ["叶如竹形", "最经典品种", "盆景常用"],
+          "parent_id": "sp-095"
+        },
+        {
+          "id": "cv-095-2",
+          "cultivar_name": "斑叶竹柏",
+          "common_names": ["花叶竹柏"],
+          "distinctive_features": ["叶片有斑纹", "观赏性高", "变异品种"],
+          "parent_id": "sp-095"
+        },
+        {
+          "id": "cv-095-3",
+          "cultivar_name": "小叶竹柏",
+          "common_names": ["迷你竹柏"],
+          "distinctive_features": ["叶片更小", "株型紧凑", "适合小盆栽"],
+          "parent_id": "sp-095"
+        }
+      ]
+    },
+    {
+      "id": "sp-096",
+      "scientific_name": "Cinnamomum camphora",
+      "common_names": ["香樟", "樟树", "芳樟"],
+      "family": "樟科",
+      "category": "tree",
+      "summary": "香樟树形优美全株芳香，是著名的风水树。",
+      "description": "香樟原产于中国、日本和朝鲜半岛，是著名的风水树和庭院树种。香樟全株含有芳香油，有驱虫功效。香樟树形优美，枝叶繁茂，象征'吉祥如意'，是中国南方常见的行道树和庭院树。",
+      "origin": "中国、日本、朝鲜半岛",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "medium",
+      "temperature_min": -10,
+      "temperature_max": 35,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高可达10-20米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-096-1",
+          "cultivar_name": "普通香樟",
+          "common_names": ["樟树"],
+          "distinctive_features": ["全株芳香", "最经典品种", "常见大型"],
+          "parent_id": "sp-096"
+        },
+        {
+          "id": "cv-096-2",
+          "cultivar_name": "芳樟",
+          "common_names": ["香樟变种"],
+          "distinctive_features": ["芳香更浓", "用于提取精油", "经济品种"],
+          "parent_id": "sp-096"
+        }
+      ]
+    },
+    {
+      "id": "sp-097",
+      "scientific_name": "Buxus sinica",
+      "common_names": ["黄杨", "瓜子黄杨", "豆瓣黄杨"],
+      "family": "黄杨科",
+      "category": "tree",
+      "summary": "黄杨生长缓慢木质细腻，是著名的盆景材料。",
+      "description": "黄杨原产于中国和日本，是著名的盆景材料和黄杨木雕原料。黄杨叶片小而密集，四季常青，生长极缓慢，有'千年黄杨'之说。黄杨木质细腻坚硬，是制作印章和木雕的珍贵材料。",
+      "origin": "中国、日本",
+      "light_requirement": "medium_indirect",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高1-6米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-097-1",
+          "cultivar_name": "普通黄杨",
+          "common_names": ["瓜子黄杨"],
+          "distinctive_features": ["叶片如瓜子", "最经典品种", "盆景常用"],
+          "parent_id": "sp-097"
+        },
+        {
+          "id": "cv-097-2",
+          "cultivar_name": "雀舌黄杨",
+          "common_names": ["细叶黄杨"],
+          "distinctive_features": ["叶片更细长", "株型更密", "盆景珍品"],
+          "parent_id": "sp-097"
+        },
+        {
+          "id": "cv-097-3",
+          "cultivar_name": "金边黄杨",
+          "common_names": ["花叶黄杨"],
+          "distinctive_features": ["叶片金边", "观赏性高", "变异品种"],
+          "parent_id": "sp-097"
+        }
+      ]
+    },
+    {
+      "id": "sp-098",
+      "scientific_name": "Camelia sinensis",
+      "common_names": ["茶", "茶树", "茶叶树"],
+      "family": "山茶科",
+      "category": "tree",
+      "summary": "茶树叶可制茶，是重要的经济作物和观赏植物。",
+      "description": "茶树原产于中国西南地区，是世界著名的饮料植物。茶树叶可制成茶叶，是世界上最重要的饮料之一。茶树叶片革质有光泽，花朵白色芳香。茶树既是重要的经济作物，也是常见的庭院绿植。",
+      "origin": "中国西南地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "high",
+      "temperature_min": -5,
+      "temperature_max": 30,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "株高1-3米",
+      "growth_rate": "medium",
+      "blooming_season": "秋季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-098-1",
+          "cultivar_name": "普通茶树",
+          "common_names": ["茶叶树"],
+          "distinctive_features": ["叶片可制茶", "最经典品种", "经济作物"],
+          "parent_id": "sp-098"
+        },
+        {
+          "id": "cv-098-2",
+          "cultivar_name": "金芽茶",
+          "common_names": ["黄芽茶"],
+          "distinctive_features": ["嫩芽黄色", "高端茶叶", "珍稀品种"],
+          "parent_id": "sp-098"
+        },
+        {
+          "id": "cv-098-3",
+          "cultivar_name": "紫芽茶",
+          "common_names": ["紫叶茶"],
+          "distinctive_features": ["嫩芽紫色", "花青素含量高", "特殊品种"],
+          "parent_id": "sp-098"
+        }
+      ]
+    },
+    {
+      "id": "sp-099",
+      "scientific_name": "Rosmarinus officinalis",
+      "common_names": ["迷迭香", "海洋之露", "艾菊"],
+      "family": "唇形科",
+      "category": "herb",
+      "summary": "迷迭香是著名的香草植物，可用于烹饪和提取精油。",
+      "description": "迷迭香原产于地中海地区，是著名的香草植物。迷迭香叶片细长如松针，揉碎后有浓郁的香气。迷迭香可用于烹饪、提取精油和芳香疗法。在西方，迷迭香象征记忆和忠诚。",
+      "origin": "地中海地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高50-150厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-099-1",
+          "cultivar_name": "普通迷迭香",
+          "common_names": ["直立迷迭香"],
+          "distinctive_features": ["直立生长", "最经典品种", "最常见"],
+          "parent_id": "sp-099"
+        },
+        {
+          "id": "cv-099-2",
+          "cultivar_name": "匍匐迷迭香",
+          "common_names": ["垂吊迷迭香"],
+          "distinctive_features": ["茎匍匐生长", "适合悬挂", "形态独特"],
+          "parent_id": "sp-099"
+        },
+        {
+          "id": "cv-099-3",
+          "cultivar_name": "蓝小孩迷迭香",
+          "common_names": ["蓝花迷迭香"],
+          "distinctive_features": ["花蓝色", "较为美观", "开花时更美"],
+          "parent_id": "sp-099"
+        }
+      ]
+    },
+    {
+      "id": "sp-100",
+      "scientific_name": "Mentha spicata",
+      "common_names": ["薄荷", "留兰香", "荷兰薄荷"],
+      "family": "唇形科",
+      "category": "herb",
+      "summary": "薄荷是最常见的香草植物，清凉芳香可食用。",
+      "description": "薄荷广泛分布于北半球温带地区，是最常见的香草植物。薄荷叶片对生，揉碎后有清凉的香气。薄荷可用于烹饪、泡茶、提取薄荷脑和制作口香糖。薄荷生长旺盛，匍匐茎扩展迅速。",
+      "origin": "北半球温带地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "high",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-80厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-100-1",
+          "cultivar_name": "普通薄荷",
+          "common_names": ["留兰香"],
+          "distinctive_features": ["清凉香气", "最经典品种", "最常见"],
+          "parent_id": "sp-100"
+        },
+        {
+          "id": "cv-100-2",
+          "cultivar_name": "胡椒薄荷",
+          "common_names": ["欧薄荷"],
+          "distinctive_features": ["凉味更浓", "适合提取精油", "药用为主"],
+          "parent_id": "sp-100"
+        },
+        {
+          "id": "cv-100-3",
+          "cultivar_name": "苹果薄荷",
+          "common_names": ["香苹果薄荷"],
+          "distinctive_features": ["带有苹果香", "柔和不刺激", "适合泡茶"],
+          "parent_id": "sp-100"
+        },
+        {
+          "id": "cv-100-4",
+          "cultivar_name": "巧克力薄荷",
+          "common_names": ["巧克力味薄荷"],
+          "distinctive_features": ["带巧克力香气", "独特风味", "新奇品种"],
+          "parent_id": "sp-100"
+        }
+      ]
+    },
+    {
+      "id": "sp-101",
+      "scientific_name": "Origanum vulgare",
+      "common_names": ["牛至", "阿里根", "披萨草"],
+      "family": "唇形科",
+      "category": "herb",
+      "summary": "牛至是著名的意大利香草，是披萨的必备调料。",
+      "description": "牛至原产于地中海地区和西亚，是著名的香草植物。牛至叶片小而圆，有浓郁的芳香。牛至是意大利料理中不可或缺的香草，特别是披萨必备的调料。牛至也可用于草药和芳香疗法。",
+      "origin": "地中海地区、西亚",
+      "light_requirement": "direct_sun",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-101-1",
+          "cultivar_name": "普通牛至",
+          "common_names": ["披萨草"],
+          "distinctive_features": ["芳香浓郁", "最经典品种", "意大利常用"],
+          "parent_id": "sp-101"
+        },
+        {
+          "id": "cv-101-2",
+          "cultivar_name": "金色牛至",
+          "common_names": ["金叶牛至"],
+          "distinctive_features": ["叶片金黄色", "观赏性高", "适合盆栽"],
+          "parent_id": "sp-101"
+        }
+      ]
+    },
+    {
+      "id": "sp-102",
+      "scientific_name": "Thymus vulgaris",
+      "common_names": ["百里香", "麝香草", "提味草"],
+      "family": "唇形科",
+      "category": "herb",
+      "summary": "百里香是著名的烹饪香草，也是蜜源植物。",
+      "description": "百里香原产于地中海地区，是著名的香草植物。百里香叶片小而浓密，揉碎后有浓郁的香气。百里香是法国料理的三大香料之一，可用于烹饪、泡茶和提取精油。百里香也是重要的蜜源植物。",
+      "origin": "地中海地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高15-30厘米",
+      "growth_rate": "slow",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-102-1",
+          "cultivar_name": "普通百里香",
+          "common_names": ["麝香草"],
+          "distinctive_features": ["香气浓郁", "最经典品种", "法国常用"],
+          "parent_id": "sp-102"
+        },
+        {
+          "id": "cv-102-2",
+          "cultivar_name": "柠檬百里香",
+          "common_names": ["柠檬香百里香"],
+          "distinctive_features": ["带有柠檬香", "适合泡茶", "清新风味"],
+          "parent_id": "sp-102"
+        },
+        {
+          "id": "cv-102-3",
+          "cultivar_name": "匍匐百里香",
+          "common_names": ["地被百里香"],
+          "distinctive_features": ["茎匍匐", "可做地被", "开花时美观"],
+          "parent_id": "sp-102"
+        }
+      ]
+    },
+    {
+      "id": "sp-103",
+      "scientific_name": "Ocimum basilicum",
+      "common_names": ["罗勒", "九层塔", "圣罗勒"],
+      "family": "唇形科",
+      "category": "herb",
+      "summary": "罗勒是著名的香草植物，叶片芳香可入菜。",
+      "description": "罗勒原产于印度和热带亚洲地区，是一种一年生或多年生草本植物。罗勒叶片带有独特的香气，是意大利料理和东南亚料理中不可或缺的香草。罗勒还有一些药用价值，可缓解头痛和消化不良。",
+      "origin": "印度、热带亚洲",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 15,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "fast",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-103-1",
+          "cultivar_name": "甜罗勒",
+          "common_names": ["大叶罗勒"],
+          "distinctive_features": ["叶片较大", "香气温和", "最适合食用"],
+          "parent_id": "sp-103"
+        },
+        {
+          "id": "cv-103-2",
+          "cultivar_name": "紫罗勒",
+          "common_names": ["紫叶罗勒"],
+          "distinctive_features": ["叶片紫红色", "观赏食用兼备", "味道较浓"],
+          "parent_id": "sp-103"
+        },
+        {
+          "id": "cv-103-3",
+          "cultivar_name": "柠檬罗勒",
+          "common_names": ["柠檬香罗勒"],
+          "distinctive_features": ["带有柠檬香气", "叶片较尖", "适合泡茶"],
+          "parent_id": "sp-103"
+        },
+        {
+          "id": "cv-103-4",
+          "cultivar_name": "九层塔",
+          "common_names": ["台湾罗勒"],
+          "distinctive_features": ["茎部紫红", "香气浓郁", "台菜常用"],
+          "parent_id": "sp-103"
+        }
+      ]
+    },
+    {
+      "id": "sp-104",
+      "scientific_name": "Salvia officinalis",
+      "common_names": ["鼠尾草", "药草鼠尾草", "洋苏草"],
+      "family": "唇形科",
+      "category": "herb",
+      "summary": "鼠尾草是著名的香草和药用植物。",
+      "description": "鼠尾草原产于地中海地区，是著名的香草和药用植物。鼠尾草叶片灰绿色有绒毛，揉碎后有浓郁的香气。鼠尾草常用于烹饪、泡茶和草药疗法。在西方，鼠尾草象征'智慧'和'长寿'。",
+      "origin": "地中海地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 30,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-104-1",
+          "cultivar_name": "普通鼠尾草",
+          "common_names": ["药草鼠尾草"],
+          "distinctive_features": ["叶片灰绿", "最经典品种", "最常用"],
+          "parent_id": "sp-104"
+        },
+        {
+          "id": "cv-104-2",
+          "cultivar_name": "紫叶鼠尾草",
+          "common_names": ["紫叶药草"],
+          "distinctive_features": ["叶片紫色", "观赏价值高", "适合花园"],
+          "parent_id": "sp-104"
+        },
+        {
+          "id": "cv-104-3",
+          "cultivar_name": "三色鼠尾草",
+          "common_names": ["彩叶鼠尾草"],
+          "distinctive_features": ["绿白紫三色", "色彩丰富", "观赏价值高"],
+          "parent_id": "sp-104"
+        }
+      ]
+    },
+    {
+      "id": "sp-105",
+      "scientific_name": "Petroselinum crispum",
+      "common_names": ["香芹", "欧芹", "荷兰芹"],
+      "family": "伞形科",
+      "category": "herb",
+      "summary": "香芹是常见的烹饪香草，可作为装饰和调味。",
+      "description": "香芹原产于地中海地区，是常见的烹饪香草。香芹叶片翠绿，有平叶和卷叶两种类型。香芹常用于西餐调味、沙拉装饰和汤类增鲜。香芹也是重要的营养来源，富含维生素。",
+      "origin": "地中海地区",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": 5,
+      "temperature_max": 25,
+      "difficulty": 1,
+      "toxicity": "无毒",
+      "mature_size": "株高30-60厘米",
+      "growth_rate": "medium",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-105-1",
+          "cultivar_name": "平叶香芹",
+          "common_names": ["意大利香芹"],
+          "distinctive_features": ["叶片平展", "香气浓郁", "最适合烹饪"],
+          "parent_id": "sp-105"
+        },
+        {
+          "id": "cv-105-2",
+          "cultivar_name": "卷叶香芹",
+          "common_names": ["皱叶香芹"],
+          "distinctive_features": ["叶片卷曲", "常用于装饰", "观赏价值高"],
+          "parent_id": "sp-105"
+        }
+      ]
+    },
+    {
+      "id": "sp-106",
+      "scientific_name": "Astrophytum asterias",
+      "common_names": ["星兜", "星球兜", "琉璃兜"],
+      "family": "仙人掌科",
+      "category": "succulent",
+      "summary": "星兜形如五角星，是仙人掌科精密属的代表品种。",
+      "description": "星兜原产于墨西哥东北部，是仙人掌科精密属的经典品种。星兜球体扁圆，有8条低棱，整个球体呈完美的五角星形，极具几何美感。星兜表皮灰绿色密被白色绒毛点和细小的刺座，无刺或仅在棱顶有微小芒刺。",
+      "origin": "墨西哥东北部",
+      "light_requirement": "bright_direct",
+      "water_requirement": "low",
+      "humidity": "low",
+      "temperature_min": 5,
+      "temperature_max": 38,
+      "difficulty": 2,
+      "toxicity": "无毒",
+      "mature_size": "直径5-12厘米",
+      "growth_rate": "slow",
+      "blooming_season": "春夏季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-106-1",
+          "cultivar_name": "普通星兜",
+          "common_names": ["星球兜"],
+          "distinctive_features": ["8棱五角星形", "白点均匀分布", "最经典品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-2",
+          "cultivar_name": "超兜",
+          "common_names": ["超级星兜"],
+          "distinctive_features": ["棱数更多(8-13棱)", "星形更完美", "白点更密集", "最受欢迎和最稀有的品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-3",
+          "cultivar_name": "琉璃兜",
+          "common_names": ["绿琉璃"],
+          "distinctive_features": ["白点极少或无", "球体呈纯绿色", "棱线清晰如五角星", "极为稀有"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-4",
+          "cultivar_name": "花园兜",
+          "common_names": ["般若"],
+          "distinctive_features": ["棱数更多", "星形不够完美", "但生长较快", "较为常见"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-5",
+          "cultivar_name": "鸾凤玉",
+          "common_names": ["三角鸾凤玉"],
+          "distinctive_features": ["3-5棱为主", "呈三角形或五角形", "形态独特", "变种品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-6",
+          "cultivar_name": "菊水",
+          "common_names": ["菊花水"],
+          "distinctive_features": ["球体较小", "白点细密", "棱数较多", "精致小巧"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-7",
+          "cultivar_name": "体内红",
+          "common_names": ["红心星兜"],
+          "distinctive_features": ["球体中心有红晕", "白点稀少", "色彩独特", "变异品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-8",
+          "cultivar_name": "螺旋兜",
+          "common_names": ["螺旋星兜"],
+          "distinctive_features": ["棱线呈螺旋状", "形态独特", "极为稀有", "爱好者收藏品"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-9",
+          "cultivar_name": "缀化星兜",
+          "common_names": ["石化星兜"],
+          "distinctive_features": ["生长点缀化", "形态异常", "呈扇形或柱形", "稀有变异"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-10",
+          "cultivar_name": "锦",
+          "common_names": ["斑锦星兜"],
+          "distinctive_features": ["球体带有黄色或红色斑锦", "色彩艳丽", "人工优选品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-11",
+          "cultivar_name": "一本刺",
+          "common_names": ["单刺星兜"],
+          "distinctive_features": ["棱顶仅一根刺", "形态独特", "稀有品种", "收藏价值高"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-12",
+          "cultivar_name": "怒涛",
+          "common_names": ["狂澜星兜"],
+          "distinctive_features": ["棱线波浪扭曲", "形态狂野", "变化丰富", "爱好者追捧"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-13",
+          "cultivar_name": "瑞凤玉",
+          "common_names": ["瑞凤"],
+          "distinctive_features": ["8-13棱", "星形优美", "白点细密", "生长较慢"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-14",
+          "cultivar_name": "龟甲兜",
+          "common_names": ["龟甲星兜"],
+          "distinctive_features": ["棱块突起如龟甲", "纹理独特", "立体感强", "观赏性高"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-15",
+          "cultivar_name": "牡丹",
+          "common_names": ["牡丹兜"],
+          "distinctive_features": ["球体扁圆如牡丹", "棱少而明显", "端庄大气", "名贵品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-16",
+          "cultivar_name": "狮子王",
+          "common_names": ["狮子"],
+          "distinctive_features": ["刺座密集有毛", "如狮子鬃毛", "威武霸气", "稀有品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-17",
+          "cultivar_name": "迷你星兜",
+          "common_names": ["小星兜"],
+          "distinctive_features": ["球体迷你小巧", "成熟株仅3-5厘米", "适合桌面", "小巧可爱"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-18",
+          "cultivar_name": "复隆",
+          "common_names": ["复隆星兜"],
+          "distinctive_features": ["棱线局部复隆", "形态凹凸", "变化多端", "趣味性强"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-19",
+          "cultivar_name": "琉璃鸾凤玉",
+          "common_names": ["绿皮鸾凤"],
+          "distinctive_features": ["鸾凤玉的琉璃化", "白点极少", "棱线清晰", "结合两者优点"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-20",
+          "cultivar_name": "斑入琉璃兜",
+          "common_names": ["入血琉璃"],
+          "distinctive_features": ["琉璃兜带斑锦", "红黄绿白四色", "极为华丽", "顶级收藏品"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-21",
+          "cultivar_name": "白云",
+          "common_names": ["白云星兜"],
+          "distinctive_features": ["白点连成片状", "如白云朵朵", "轻柔飘逸", "独特美感"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-22",
+          "cultivar_name": "恩塚",
+          "common_names": ["恩塚星兜"],
+          "distinctive_features": ["白点呈纵向分布", "纹理如梯田", "日本选育", "品质优良"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-23",
+          "cultivar_name": "大统领",
+          "common_names": ["大统领鸾凤玉"],
+          "distinctive_features": ["鸾凤玉的大型种", "株型较大", "气势磅礴", "棱数5-8条"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-24",
+          "cultivar_name": "海王",
+          "common_names": ["海王星兜"],
+          "distinctive_features": ["球体带蓝绿色调", "如海洋色彩", "清凉感", "独特品相"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-25",
+          "cultivar_name": "多头星兜",
+          "common_names": ["群生星兜"],
+          "distinctive_features": ["基部群生多球", "一盆多头", "壮观丰富", "养护较难"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-26",
+          "cultivar_name": "三角兜",
+          "common_names": ["三角星兜"],
+          "distinctive_features": ["仅3条棱", "呈完美三角形", "极为稀有", "几何美感"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-27",
+          "cultivar_name": "四角兜",
+          "common_names": ["四角星兜"],
+          "distinctive_features": ["4条棱", "正方形轮廓", "方正端正", "少见品种"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-28",
+          "cultivar_name": "五角",
+          "common_names": ["五角星兜"],
+          "distinctive_features": ["5条棱完美五角星", "最标准的星形", "经典代表", "形态完美"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-29",
+          "cultivar_name": "奇迹",
+          "common_names": ["奇迹星兜"],
+          "distinctive_features": ["斑锦+缀化双重变异", "极为稀有", "可遇不可求", "天价收藏品"],
+          "parent_id": "sp-106"
+        },
+        {
+          "id": "cv-106-30",
+          "cultivar_name": "螺旋鸾凤玉",
+          "common_names": ["旋转鸾凤"],
+          "distinctive_features": ["棱线螺旋上升", "形态盘旋", "如龙卷风", "独特变异"],
+          "parent_id": "sp-106"
+        }
+      ]
+    },
+    {
+      "id": "sp-107",
+      "scientific_name": "Ginkgo biloba",
+      "common_names": ["银杏", "白果", "公孙树"],
+      "family": "银杏科",
+      "category": "tree",
+      "summary": "银杏是活化石植物，叶片如扇，秋叶金黄。",
+      "description": "银杏原产于中国，是著名的活化石植物。银杏叶片扇形如折扇，秋季变金黄色，极具观赏价值。银杏树形优美，寿命极长，是中国四大长寿观赏树之一。银杏果可食用，但有小毒。",
+      "origin": "中国",
+      "light_requirement": "direct_sun",
+      "water_requirement": "moderate",
+      "humidity": "medium",
+      "temperature_min": -20,
+      "temperature_max": 38,
+      "difficulty": 1,
+      "toxicity": "果实有小毒",
+      "mature_size": "株高可达20-30米",
+      "growth_rate": "slow",
+      "blooming_season": "春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-107-1",
+          "cultivar_name": "普通银杏",
+          "common_names": ["实生银杏"],
+          "distinctive_features": ["树形高大", "雌株会结果", "最经典品种"],
+          "parent_id": "sp-107"
+        },
+        {
+          "id": "cv-107-2",
+          "cultivar_name": "雄株银杏",
+          "common_names": ["公银杏"],
+          "distinctive_features": ["不结果", "树形更优美", "更适合做行道树"],
+          "parent_id": "sp-107"
+        },
+        {
+          "id": "cv-107-3",
+          "cultivar_name": "塔形银杏",
+          "common_names": ["窄冠银杏"],
+          "distinctive_features": ["树冠窄小直立", "形如塔状", "适合庭园种植"],
+          "parent_id": "sp-107"
+        },
+        {
+          "id": "cv-107-4",
+          "cultivar_name": "裂叶银杏",
+          "common_names": ["深裂叶银杏"],
+          "distinctive_features": ["叶片深裂如蝴蝶", "观赏价值更高", "变异品种"],
+          "parent_id": "sp-107"
+        },
+        {
+          "id": "cv-107-5",
+          "cultivar_name": "金叶银杏",
+          "common_names": ["黄叶银杏"],
+          "distinctive_features": ["春季叶色金黄", "如同黄金", "极为壮观"],
+          "parent_id": "sp-107"
+        }
+      ]
+    },
+    {
+      "id": "sp-108",
+      "scientific_name": "Eriobotrya japonica",
+      "common_names": ["枇杷", "卢橘", "金丸"],
+      "family": "蔷薇科",
+      "category": "tree",
+      "summary": "常绿小乔木，花期10-12月，果期翌年5-6月",
+      "description": "枇杷原产中国南方，树形优美，四季常绿，秋末冬初开花，春末夏初果实成熟。金黄色的果实酸甜可口，具有润肺止咳的功效。叶形大而深绿，可用于观赏。",
+      "origin": "中国南方",
+      "light_requirement": "全日照",
+      "water_requirement": "保持土壤湿润",
+      "temperature_min": -5,
+      "temperature_max": 38,
+      "difficulty": 2,
+      "toxicity": "果核有小毒",
+      "mature_size": "株高3-8米",
+      "growth_rate": "medium",
+      "blooming_season": "秋末冬初",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-108-1",
+          "cultivar_name": "大红袍",
+          "common_names": ["红种枇杷"],
+          "distinctive_features": ["果皮橙红色", "果肉厚", "汁多味甜", "产量高"],
+          "parent_id": "sp-108"
+        },
+        {
+          "id": "cv-108-2",
+          "cultivar_name": "白沙枇杷",
+          "common_names": ["白种枇杷"],
+          "distinctive_features": ["果皮淡黄色", "果肉白色", "质细腻", "味极甜"],
+          "parent_id": "sp-108"
+        },
+        {
+          "id": "cv-108-3",
+          "cultivar_name": "茂木",
+          "common_names": ["茂木枇杷"],
+          "distinctive_features": ["果形大", "果肉厚", "耐储运", "日本主栽品种"],
+          "parent_id": "sp-108"
+        },
+        {
+          "id": "cv-108-4",
+          "cultivar_name": "大五星",
+          "common_names": ["大五星枇杷"],
+          "distinctive_features": ["果实圆形", "萼孔大而深", "形似五星", "肉质细嫩"],
+          "parent_id": "sp-108"
+        },
+        {
+          "id": "cv-108-5",
+          "cultivar_name": "解放钟",
+          "common_names": ["解放钟枇杷"],
+          "distinctive_features": ["果形特大", "果形钟状", "单果可达100克", "产量高"],
+          "parent_id": "sp-108"
+        },
+        {
+          "id": "cv-108-6",
+          "cultivar_name": "早黄",
+          "common_names": ["早黄枇杷"],
+          "distinctive_features": ["成熟期早", "5月上旬成熟", "果皮黄色", "味甜酸"],
+          "parent_id": "sp-108"
+        },
+        {
+          "id": "cv-108-7",
+          "cultivar_name": "软条白沙",
+          "common_names": ["软条枇杷"],
+          "distinctive_features": ["果肉柔软多汁", "含糖量高", "品质上等", "不耐储运"],
+          "parent_id": "sp-108"
+        }
+      ]
+    },
+    {
+      "id": "sp-109",
+      "scientific_name": "Litchi chinensis",
+      "common_names": ["荔枝", "离支", "丹荔"],
+      "family": "无患子科",
+      "category": "tree",
+      "summary": "常绿乔木，花期春季，果期6-7月",
+      "description": "荔枝原产中国南部，为著名热带水果。树形优美，枝叶繁茂，果实外壳红艳，果肉晶莹剔透，汁多味甜，香气浓郁。有\"果中皇后\"之美誉。",
+      "origin": "中国南部",
+      "light_requirement": "全日照",
+      "water_requirement": "保持土壤湿润",
+      "temperature_min": 0,
+      "temperature_max": 40,
+      "difficulty": 3,
+      "toxicity": "阴虚火旺者不宜多食",
+      "mature_size": "株高10-15米",
+      "growth_rate": "medium",
+      "blooming_season": "春季",
+      "image_url": "",
+      "cultivars": [
+        {
+          "id": "cv-109-1",
+          "cultivar_name": "妃子笑",
+          "common_names": ["笑荔"],
+          "distinctive_features": ["果皮红绿相间", "果肉爽脆", "味甜微香", "早熟品种"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-2",
+          "cultivar_name": "糯米糍",
+          "common_names": ["糯米荔", "雪糖荔"],
+          "distinctive_features": ["果肉软糯", "汁少味甜", "核小", "品质极佳"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-3",
+          "cultivar_name": "桂味",
+          "common_names": ["桂枝荔"],
+          "distinctive_features": ["果皮浅红色", "果肉清脆", "有桂花香味", "核小"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-4",
+          "cultivar_name": "槐枝",
+          "common_names": ["淮枝", "槐安荔"],
+          "distinctive_features": ["果实圆形", "果皮暗红", "肉质软滑", "晚熟品种"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-5",
+          "cultivar_name": "白糖罂",
+          "common_names": ["白糖荔"],
+          "distinctive_features": ["果皮红色", "果肉白中带红", "汁多味甜", "早熟"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-6",
+          "cultivar_name": "白蜡",
+          "common_names": ["白蜡荔"],
+          "distinctive_features": ["果皮浅红色", "果肉白色", "肉质细滑", "中熟品种"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-7",
+          "cultivar_name": "状元红",
+          "common_names": ["红荔", "状元荔"],
+          "distinctive_features": ["果皮紫红色", "果肉厚实", "味甜香浓", "晚熟"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-8",
+          "cultivar_name": "三月红",
+          "common_names": ["早荔"],
+          "distinctive_features": ["成熟最早", "3月即可成熟", "果皮黄绿色", "味酸"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-9",
+          "cultivar_name": "挂绿",
+          "common_names": ["增城挂绿"],
+          "distinctive_features": ["果皮红中带绿", "果肉晶莹剔透", "爽脆清甜", "稀有品种"],
+          "parent_id": "sp-109"
+        },
+        {
+          "id": "cv-109-10",
+          "cultivar_name": "仙婆荔",
+          "common_names": ["仙婆荔枝"],
+          "distinctive_features": ["果实特大", "果皮鲜红", "肉厚核小", "品质优良"],
+          "parent_id": "sp-109"
+        }
+      ]
+    }
+  ]
+}
